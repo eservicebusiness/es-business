@@ -1,0 +1,1202 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E.S המרכז לניהול ובקרה חשבונאית · בקרה פנימית לעסקים ולמשפחות</title>
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="המרכז לניהול ובקרה חשבונאית: רואה החשבון מדווח על העבר, אנחנו שומרים לך על העתיד">
+<meta property="og:description" content="בקרה פנימית חיצונית ובלתי תלויה לעסקים, לחברות נדל״ן ולמשפחות. 30+ שנות ניסיון.">
+<script>document.documentElement.classList.add('anim-pending', 'js'); setTimeout(() => document.documentElement.classList.remove('anim-pending'), 2500);</script>
+<link rel="icon" href="assets/img/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;900&family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy-0:#08101E;--navy-1:#0C1628;--navy:#14233B;--navy-2:#1B2E4B;
+  --ivory:#F6F1E7;--paper:#FBF8F1;--sand:#EDE3D1;
+  --gold:#C9A36A;--gold-2:#E6CD96;--gold-d:#9C7A43;--teal:#16A892;--teal-l:#3DCDB0;--teal-d:#0E7C6B;
+  --ink:#14233B;--muted:#5E6475;--wa:#25D366;
+  --line:rgba(20,35,59,.12);--shadow:0 30px 70px -30px rgba(8,16,30,.55);--hdr:76px;--promo:36px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:'Heebo',system-ui,sans-serif;background:var(--navy-1);color:var(--ink);overflow-x:clip;line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+section{position:relative}
+.ico{width:1.2em;height:1.2em;flex:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+[hidden]{display:none!important}
+h1,h2,h3,.serif{font-family:'Frank Ruhl Libre','Heebo',serif;font-weight:700;line-height:1.12;letter-spacing:-.005em}
+h1,h2{text-wrap:balance}
+h2{font-size:clamp(34px,4.6vw,62px)}
+.sec{padding:clamp(84px,10vw,140px) 0}
+.sec-head{max-width:800px;margin-bottom:clamp(36px,5vw,60px)}
+.sec-head.center{margin-inline:auto;text-align:center}
+.sec-head p{font-size:clamp(17px,1.45vw,20px);color:var(--muted);margin-top:16px}
+.dark{color:var(--ivory)}
+.dark .sec-head p{color:rgba(246,241,231,.72)}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-weight:700;font-size:14px;letter-spacing:.04em;color:#84652F;margin-bottom:18px}
+.kicker::before{content:"";width:34px;height:1.5px;background:currentColor}
+.dark .kicker{color:var(--gold)}
+.gold{color:var(--gold)}
+.dark .gold{color:var(--gold-2)}
+.hl{position:relative;white-space:nowrap}
+.hl::after{content:"";position:absolute;inset:auto 0 -.04em;height:.07em;min-height:2px;border-radius:2px;background:linear-gradient(90deg,var(--gold-2),var(--gold));transform:scaleX(0);transform-origin:right;transition:transform 1.1s cubic-bezier(.7,0,.2,1)}
+.hl.on::after,html:not(.gsap) .hl::after{transform:scaleX(1)}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.14em;margin-bottom:-.14em}
+.wi{display:inline-block}
+
+/* Backgrounds */
+.fx{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.paper-bg{background:var(--ivory)}
+.paper-bg .fx{background-image:repeating-linear-gradient(180deg,transparent 0 33px,rgba(20,35,59,.05) 33px 34px);-webkit-mask-image:linear-gradient(180deg,transparent,#000 20%,#000 80%,transparent);mask-image:linear-gradient(180deg,transparent,#000 20%,#000 80%,transparent)}
+.paper-bg .fx::after{content:"";position:absolute;width:640px;height:640px;border-radius:50%;background:radial-gradient(circle,rgba(201,163,106,.22),transparent 65%);top:-200px;left:-160px;animation:drift 18s ease-in-out infinite alternate}
+.navy-bg{background:var(--navy)}
+.navy-bg .fx{background-image:radial-gradient(rgba(230,205,150,.18) 1px,transparent 1.4px);background-size:30px 30px;animation:dots 26s linear infinite;-webkit-mask-image:radial-gradient(ellipse at 50% 40%,#000 15%,transparent 70%);mask-image:radial-gradient(ellipse at 50% 40%,#000 15%,transparent 70%)}
+.navy-bg .fx::after{content:"";position:absolute;width:760px;height:760px;border-radius:50%;background:radial-gradient(circle,rgba(22,168,146,.16),transparent 65%);bottom:-280px;right:-200px;animation:drift 22s ease-in-out infinite alternate}
+@keyframes dots{to{background-position:30px 30px}}
+@keyframes drift{to{transform:translate(80px,50px) scale(1.15)}}
+
+/* Buttons */
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:700;border-radius:12px;padding:15px 26px;font-size:17px;white-space:nowrap;transition:transform .25s,box-shadow .25s,background .25s,color .25s;overflow:hidden;isolation:isolate}
+.btn-gold{background:linear-gradient(135deg,var(--gold-2),var(--gold));color:var(--navy-0);box-shadow:0 16px 30px -14px rgba(201,163,106,.85)}
+.btn-gold::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(120%);animation:shine 5s ease-in-out infinite;z-index:-1}
+@keyframes shine{0%,65%{transform:translateX(120%)}85%,100%{transform:translateX(-120%)}}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 22px 38px -14px rgba(201,163,106,.95)}
+.btn-xl{font-size:19px;padding:18px 32px}
+.btn-line{color:var(--ivory);box-shadow:inset 0 0 0 1.5px rgba(246,241,231,.35)}
+.btn-line:hover{box-shadow:inset 0 0 0 1.5px var(--gold-2);color:var(--gold-2)}
+.btn-navy{background:var(--navy);color:var(--ivory)}
+.btn-navy:hover{background:var(--navy-2);transform:translateY(-2px)}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 14px 28px -14px rgba(37,211,102,.8)}
+.btn-wa:hover{transform:translateY(-2px)}
+.btn .arrow{transition:transform .25s}
+.btn:hover .arrow{transform:translateX(-5px)}
+.btn .ico{width:20px;height:20px}
+
+/* Header */
+.hdr{position:fixed;inset:0 0 auto;z-index:60}
+.promo{display:flex;align-items:center;justify-content:center;gap:14px;height:var(--promo);background:var(--navy-0);color:var(--ivory);font-size:14px;overflow:hidden;transition:height .35s;border-bottom:1px solid rgba(201,163,106,.25)}
+.promo b{color:var(--gold-2)}
+.promo a{color:var(--gold-2);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.promo .pulse{width:8px;height:8px;border-radius:50%;background:var(--gold);animation:ping 1.8s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(201,163,106,.7)}70%,100%{box-shadow:0 0 0 9px rgba(201,163,106,0)}}
+.hdr.is-solid .promo{height:0}
+.bar{position:relative;background:rgba(12,22,40,.92);transition:background .35s,box-shadow .35s}
+.js .hdr:not(.is-solid) .bar{background:transparent}
+.hdr.is-solid .bar{background:rgba(246,241,231,.9);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 12px 30px -22px rgba(8,16,30,.6)}
+.bar-in{height:var(--hdr);display:flex;align-items:center;gap:30px}
+.logo{position:relative;display:block;height:58px}
+.logo img{height:58px;width:auto;transition:opacity .35s}
+.logo .lg-dark{position:absolute;inset:0;opacity:0}
+.hdr.is-solid .logo .lg-light{opacity:0}
+.hdr.is-solid .logo .lg-dark{opacity:1}
+.nav{display:flex;gap:4px;font-weight:500;font-size:16px;color:var(--ivory);transition:color .35s}
+.hdr.is-solid .nav{color:var(--ink)}
+.nav a{padding:8px 12px;border-radius:8px;position:relative}
+.nav a::after{content:"";position:absolute;inset:auto 12px 2px;height:1.5px;background:var(--gold);transform:scaleX(0);transform-origin:right;transition:transform .3s}
+.nav a:hover::after{transform:scaleX(1)}
+.bar-actions{margin-inline-start:auto;display:flex;align-items:center;gap:10px}
+.icon-btn{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:var(--wa);color:#fff}
+.icon-btn .ico{width:24px;height:24px}
+.bar .btn{padding:12px 20px;font-size:16px}
+.progress{position:absolute;bottom:0;right:0;height:2px;width:calc(var(--p,0) * 100%);background:linear-gradient(90deg,var(--teal),var(--gold));opacity:0;transition:opacity .3s}
+.hdr.is-solid .progress{opacity:1}
+
+/* Hero */
+.hero{min-height:100svh;padding:calc(var(--hdr) + var(--promo) + 40px) 0 90px;background:radial-gradient(1200px 700px at 75% 20%,#1E3456 0%,var(--navy-1) 55%,var(--navy-0) 100%);color:var(--ivory);overflow:clip;display:flex;align-items:center}
+.hero .fx{background-image:linear-gradient(rgba(230,205,150,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(230,205,150,.06) 1px,transparent 1px);background-size:72px 72px;animation:dots 30s linear infinite;-webkit-mask-image:radial-gradient(ellipse at 30% 50%,#000 10%,transparent 70%);mask-image:radial-gradient(ellipse at 30% 50%,#000 10%,transparent 70%)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:15px;font-weight:500;color:var(--gold-2);padding:7px 16px;border-radius:99px;box-shadow:inset 0 0 0 1px rgba(201,163,106,.4);background:rgba(201,163,106,.06);margin-bottom:24px}
+.eyebrow .ico{width:18px;height:18px}
+.hero h1{font-size:clamp(42px,5.4vw,82px);font-weight:900}
+.hero h1 .line2{display:block;color:var(--gold-2)}
+.lead{font-size:clamp(18px,1.5vw,21px);color:rgba(246,241,231,.78);max-width:600px;margin:24px 0 32px}
+.lead b{color:var(--ivory);font-weight:700}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap}
+.trust{list-style:none;display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:34px;font-size:15px;color:rgba(246,241,231,.8)}
+.trust li{display:flex;align-items:center;gap:8px}
+.trust .ico{color:var(--teal-l);width:20px;height:20px}
+.hero-visual{position:relative;padding:20px 30px 30px}
+.frame{position:relative;width:min(430px,100%);margin-inline:auto}
+.frame::before{content:"";position:absolute;inset:-16px 16px 16px -16px;border:1.5px solid rgba(201,163,106,.55);border-radius:28px}
+.frame-in{position:relative;aspect-ratio:4/5;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);background:#3a2d27}
+.frame-in video,.frame-in img{width:100%;height:100%;object-fit:cover}
+.frame-in::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(8,16,30,.65))}
+.nameplate{position:absolute;z-index:2;bottom:20px;right:22px;left:22px;color:var(--ivory)}
+.nameplate b{display:block;font-family:'Frank Ruhl Libre',serif;font-size:24px}
+.nameplate small{color:var(--gold-2);font-size:14px}
+.card-float{position:absolute;z-index:3;background:var(--paper);color:var(--ink);border-radius:18px;padding:16px 18px;box-shadow:0 26px 50px -20px rgba(8,16,30,.7)}
+.finding{top:9%;left:-6%;width:236px;border-top:3px solid var(--gold)}
+.finding .tag{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--teal-d);letter-spacing:.03em}
+.finding .tag .ico{width:15px;height:15px}
+.finding .num{display:block;font-family:'Frank Ruhl Libre',serif;font-size:32px;font-weight:900;line-height:1.1;margin-top:4px;direction:ltr;text-align:right}
+.finding small{color:var(--muted);font-size:13.5px;line-height:1.35;display:block}
+.statcard{top:44%;right:-9%;width:200px;background:var(--navy-2);color:var(--ivory);border:1px solid rgba(201,163,106,.35)}
+.statcard b{display:block;font-family:'Frank Ruhl Libre',serif;font-size:40px;font-weight:900;color:var(--gold-2);line-height:1}
+.statcard small{font-size:13px;color:rgba(246,241,231,.75);line-height:1.35;display:block;margin-top:6px}
+.obj{position:absolute;pointer-events:none;filter:drop-shadow(0 20px 22px rgba(0,0,0,.45))}
+.obj img{width:100%}
+.coin-a{width:96px;top:-4%;right:12%}
+.coin-b{width:62px;bottom:20%;left:-11%;filter:drop-shadow(0 14px 14px rgba(0,0,0,.4)) blur(.4px)}
+.coin-c{width:44px;top:-2%;left:16%;filter:blur(1.2px) drop-shadow(0 10px 10px rgba(0,0,0,.4));opacity:.85}
+.mag-hero{width:160px;bottom:-8%;left:-12%;rotate:16deg}
+
+/* Stats */
+.stats{padding:60px 0;border-bottom:1px solid var(--line)}
+.stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.stat{padding:8px 24px;border-inline-start:1px solid var(--line)}
+.stat:first-child{border:0}
+.stat b{display:flex;align-items:baseline;gap:4px;font-family:'Frank Ruhl Libre',serif;font-weight:900;font-size:clamp(40px,4.4vw,60px);line-height:1;color:var(--navy);direction:ltr;justify-content:flex-end}
+.stat b em{font-style:normal;font-size:.55em;color:var(--gold-d)}
+.stat p{color:var(--muted);font-size:15.5px;margin-top:10px;line-height:1.45}
+
+/* Scanner */
+.scan{background:var(--navy);color:var(--ivory);overflow:clip}
+.scan-grid{position:relative;display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:center;padding:120px 0}
+.scan-copy p{color:rgba(246,241,231,.75);font-size:18px;margin-top:16px;max-width:460px}
+.found-count{display:flex;align-items:center;gap:16px;margin-top:30px;padding:16px 20px;border-radius:16px;background:rgba(246,241,231,.05);box-shadow:inset 0 0 0 1px rgba(201,163,106,.3);max-width:360px}
+.found-count b{font-family:'Frank Ruhl Libre',serif;font-size:46px;font-weight:900;color:var(--gold-2);line-height:1;min-width:46px;text-align:center}
+.found-count span{font-size:15px;line-height:1.35;color:rgba(246,241,231,.8)}
+.flag-list{list-style:none;margin-top:18px;display:flex;flex-wrap:wrap;gap:8px}
+.flag-list li{font-size:13.5px;padding:5px 12px;border-radius:99px;background:rgba(246,241,231,.06);color:rgba(246,241,231,.55);transition:background .4s,color .4s}
+.flag-list li.on{background:var(--gold);color:var(--navy-0);font-weight:700}
+.ledger-wrap{position:relative}
+.ledger{position:relative;background:var(--paper);color:var(--ink);border-radius:18px;padding:22px 24px 18px;box-shadow:0 40px 80px -30px rgba(0,0,0,.7);font-size:15px}
+.ledger::before{content:"";position:absolute;inset:0;border-radius:18px;background:repeating-linear-gradient(180deg,transparent 0 37px,rgba(20,35,59,.06) 37px 38px);pointer-events:none}
+.ledger-title{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--navy);padding-bottom:10px;margin-bottom:4px}
+.ledger-title b{font-family:'Frank Ruhl Libre',serif;font-size:20px}
+.ledger-title small{color:var(--muted);font-size:13px}
+.lrow{position:relative;display:grid;grid-template-columns:62px minmax(0,1fr) 64px 92px 120px;gap:10px;align-items:center;height:clamp(29px,4.3vh,38px);padding:0 8px;border-radius:6px;transition:background .45s}
+.lrow.head{font-weight:700;font-size:13px;color:var(--muted);height:32px}
+.lrow.head span:nth-child(4){direction:rtl}
+html:not(.gsap) .flag-list li{background:var(--gold);color:var(--navy-0);font-weight:700}
+html:not(.js) .svc-tabs{display:none}
+html:not(.js) .svc-panel + .svc-panel{margin-top:18px}
+.cta-note{margin-top:14px;font-size:15px;color:rgba(246,241,231,.7)}
+.wa-link{display:none}
+.lrow span:nth-child(4){text-align:left;direction:ltr;font-variant-numeric:tabular-nums;font-weight:500}
+.lrow span:nth-child(3){color:var(--muted);font-variant-numeric:tabular-nums}
+.lrow span:nth-child(2){white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lrow .flag{justify-self:start;white-space:nowrap;font-style:normal;font-size:12.5px;font-weight:700;padding:3px 10px;border-radius:7px;background:var(--gold);color:var(--navy-0);opacity:0;scale:.6;transition:opacity .35s,scale .45s cubic-bezier(.3,1.7,.5,1)}
+.lrow.hit{background:rgba(201,163,106,.22)}
+.lrow.hit .flag{opacity:1;scale:1}
+.lrow.hit span:nth-child(2){text-decoration:underline wavy rgba(156,122,67,.8);text-underline-offset:4px}
+html:not(.gsap) .lrow[data-flag]{background:rgba(201,163,106,.22)}
+html:not(.gsap) .lrow[data-flag] .flag{opacity:1;scale:1}
+.ledger-note{margin-top:10px;font-size:12px;color:var(--muted)}
+.lens{position:absolute;z-index:4;width:var(--L,190px);height:var(--L,190px);border-radius:50%;pointer-events:none;display:none}
+.gsap .lens{display:block}
+.lens-view{position:absolute;inset:0;border-radius:50%;overflow:hidden;background:var(--paper);box-shadow:0 0 0 7px var(--teal),0 0 0 9px rgba(255,255,255,.25),0 30px 50px -10px rgba(0,0,0,.6),inset 0 0 30px rgba(20,35,59,.18)}
+.lens-view::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.55),transparent 40%)}
+.lens-clone{position:absolute;top:0;right:auto;left:0;transform-origin:0 0;pointer-events:none}
+.lens-handle{position:absolute;width:14px;height:96px;border-radius:7px;background:linear-gradient(90deg,#0f8b78,var(--teal),#0f8b78);left:calc(50% - 7px);top:calc(100% - 4px);transform-origin:50% 0;rotate:-38deg;translate:0 -6px;box-shadow:0 14px 20px -8px rgba(0,0,0,.5)}
+
+/* Compare */
+.compare .cards{display:grid;grid-template-columns:1fr auto 1fr;gap:26px;align-items:stretch}
+.cmp-card{border-radius:24px;padding:34px 32px}
+.cmp-card h3{font-size:clamp(24px,2.2vw,32px);display:flex;align-items:center;gap:12px}
+.cmp-card h3 small{font-family:'Heebo',sans-serif;font-size:13px;font-weight:700;letter-spacing:.04em;padding:4px 10px;border-radius:99px}
+.cmp-card ul{list-style:none;margin-top:22px;display:grid;gap:14px}
+.cmp-card li{display:flex;gap:12px;align-items:flex-start;font-size:17px}
+.cmp-card li .ico{margin-top:4px;width:20px;height:20px}
+.cmp-past{background:var(--paper);box-shadow:inset 0 0 0 1px var(--line)}
+.cmp-past h3 small{background:rgba(20,35,59,.07);color:var(--muted)}
+.cmp-past li .ico{color:var(--muted)}
+.cmp-future{background:var(--navy);color:var(--ivory);box-shadow:var(--shadow);position:relative;overflow:hidden}
+.cmp-future::before{content:"";position:absolute;inset:0;background:radial-gradient(500px 300px at 0% 0%,rgba(201,163,106,.25),transparent 70%)}
+.cmp-future > *{position:relative}
+.cmp-future h3 small{background:var(--gold);color:var(--navy-0)}
+.cmp-future li .ico{color:var(--gold-2)}
+.plus{align-self:center;width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--gold-2),var(--gold));color:var(--navy-0);font-family:'Frank Ruhl Libre',serif;font-size:36px;font-weight:900;box-shadow:0 14px 30px -10px rgba(201,163,106,.9)}
+.compare-note{text-align:center;margin-top:34px;font-size:clamp(19px,1.8vw,24px);font-family:'Frank Ruhl Libre',serif;font-weight:700}
+
+/* Services */
+.services{background:var(--navy-1);color:var(--ivory);overflow:clip}
+.svc{display:grid;grid-template-columns:340px 1fr;gap:40px;align-items:start}
+.svc-tabs{display:grid;gap:6px;position:sticky;top:calc(var(--hdr) + 30px)}
+.svc-tab{display:flex;align-items:center;gap:16px;text-align:right;padding:16px 18px;border-radius:14px;color:rgba(246,241,231,.7);transition:background .3s,color .3s;font-size:18px;font-weight:500}
+.svc-tab i{font-style:normal;font-family:'Frank Ruhl Libre',serif;font-size:15px;color:var(--gold);width:28px}
+.svc-tab:hover{background:rgba(246,241,231,.05);color:var(--ivory)}
+.svc-tab[aria-selected="true"]{background:rgba(201,163,106,.12);color:var(--ivory);box-shadow:inset -3px 0 0 var(--gold)}
+.svc-panel{position:relative;border-radius:26px;padding:clamp(28px,3.4vw,46px);background:linear-gradient(160deg,var(--navy-2),var(--navy));box-shadow:inset 0 0 0 1px rgba(201,163,106,.22),var(--shadow);min-height:470px}
+.svc-panel[hidden]{display:none}
+.svc-panel .p-ico{width:62px;height:62px;border-radius:16px;display:grid;place-items:center;background:rgba(201,163,106,.12);color:var(--gold-2);margin-bottom:22px}
+.svc-panel .p-ico .ico{width:32px;height:32px}
+.svc-panel h3{font-size:clamp(28px,2.8vw,40px)}
+.svc-panel h3 span{color:var(--gold-2)}
+.svc-panel > p{color:rgba(246,241,231,.78);font-size:18px;margin-top:12px;max-width:640px}
+.svc-cols{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:28px 0 30px}
+.svc-cols div{padding:20px 22px;border-radius:16px;background:rgba(8,16,30,.35)}
+.svc-cols b{display:block;font-size:13px;letter-spacing:.06em;color:var(--teal-l);margin-bottom:8px}
+.svc-cols p{color:rgba(246,241,231,.82);font-size:16px}
+
+/* Year end */
+.yearend{background:linear-gradient(120deg,#B8935A,var(--gold-2) 55%,#D9B87C);color:var(--navy-0);overflow:clip;padding:clamp(70px,8vw,110px) 0}
+.yearend .fx{background-image:repeating-linear-gradient(-45deg,rgba(255,255,255,.12) 0 2px,transparent 2px 22px)}
+.ye-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center}
+.ye-grid h2{font-size:clamp(34px,4.4vw,58px)}
+.ye-grid p{font-size:19px;margin-top:14px;max-width:560px}
+.ye-chips{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 30px}
+.ye-chips span{background:rgba(8,16,30,.1);border-radius:99px;padding:8px 16px;font-weight:700;font-size:15px}
+.ticket{position:relative;background:var(--navy);color:var(--ivory);border-radius:22px;padding:30px;box-shadow:0 30px 60px -24px rgba(8,16,30,.7)}
+.ticket::before,.ticket::after{content:"";position:absolute;top:50%;width:28px;height:28px;border-radius:50%;background:#D4B276;translate:0 -50%}
+.ticket::before{right:-14px}
+.ticket::after{left:-14px}
+.ticket small{color:var(--gold-2);font-weight:700;font-size:13px;letter-spacing:.06em}
+.ticket .price{display:block;font-family:'Frank Ruhl Libre',serif;font-size:56px;font-weight:900;line-height:1.05;margin:6px 0}
+.ticket .price span{font-size:20px;font-weight:500;color:rgba(246,241,231,.7)}
+.ticket hr{border:0;border-top:1.5px dashed rgba(246,241,231,.25);margin:16px 0}
+.ticket li{list-style:none;display:flex;gap:10px;font-size:15px;margin-bottom:8px;color:rgba(246,241,231,.85)}
+.ticket li .ico{color:var(--gold-2);width:18px;height:18px;margin-top:3px}
+.coins-obj{position:absolute;z-index:0;width:150px;bottom:-30px;left:2%;filter:drop-shadow(0 24px 22px rgba(60,40,10,.45))}
+
+/* Cases */
+.cases{overflow:clip}
+.case-grid{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr .8fr;gap:22px;align-items:stretch}
+.case{position:relative;background:var(--paper);border-radius:24px;padding:30px 28px;box-shadow:0 24px 50px -32px rgba(8,16,30,.5);display:flex;flex-direction:column}
+.case .quote{font-family:'Frank Ruhl Libre',serif;font-size:21px;font-weight:700}
+.case .big{display:block;font-family:'Frank Ruhl Libre',serif;font-weight:900;font-size:clamp(42px,4vw,58px);color:var(--navy);line-height:1.05;margin:18px 0 4px;direction:ltr;text-align:right}
+.case .big em{font-style:normal;color:var(--gold-d);font-size:.6em}
+.case .what{color:var(--muted);font-size:15.5px}
+.case p{margin-top:14px;font-size:16px}
+.case .caught{margin-top:auto;padding-top:18px;border-top:1px dashed var(--line);font-size:14.5px;color:var(--muted)}
+.case .caught b{color:var(--teal-d)}
+.case-video{position:relative;border-radius:24px;overflow:hidden;min-height:420px;background:#000;cursor:pointer;display:block;box-shadow:var(--shadow);text-align:right;color:var(--ivory)}
+.case-video video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.case-video:hover video{transform:scale(1.04)}
+.case-video::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 38%,rgba(8,16,30,.94) 66%,var(--navy-0))}
+.play{position:absolute;z-index:2;top:18px;left:18px;width:56px;height:56px;border-radius:50%;background:rgba(246,241,231,.92);color:var(--navy);display:grid;place-items:center;transition:transform .3s}
+.play .ico{width:22px;height:22px}
+.case-video:hover .play,.reel:hover .play{transform:scale(1.1)}
+.vmeta{position:absolute;z-index:2;bottom:20px;right:22px;left:22px}
+.vmeta b{display:block;font-family:'Frank Ruhl Libre',serif;font-size:22px;line-height:1.25}
+.vmeta small{color:var(--gold-2);font-size:14px}
+.cases-note{margin-top:18px;font-size:13.5px;color:var(--muted);text-align:center}
+.receipt{position:absolute;z-index:0;width:120px;pointer-events:none;filter:drop-shadow(0 18px 18px rgba(8,16,30,.25));opacity:.95}
+.receipt-a{top:8%;left:3%;rotate:-14deg}
+.receipt-b{bottom:6%;right:2%;width:90px;rotate:12deg}
+
+/* Process */
+.process{background:var(--navy);color:var(--ivory);overflow:clip}
+.steps{position:relative;max-width:820px;margin-inline:auto;padding-right:90px}
+.rail{position:absolute;right:32px;top:10px;bottom:10px;width:2px;background:rgba(246,241,231,.12)}
+.rail i{position:absolute;inset:0;background:linear-gradient(180deg,var(--gold-2),var(--gold));transform-origin:top;transform:scaleY(1)}
+.gsap .rail i{transform:scaleY(0)}
+.roll{position:absolute;right:6px;top:-24px;width:54px;z-index:1;filter:drop-shadow(0 10px 12px rgba(0,0,0,.5))}
+.step{position:relative;padding:22px 0 46px}
+.step::before{content:attr(data-n);position:absolute;z-index:2;right:-90px;top:18px;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;background:var(--navy-1);box-shadow:inset 0 0 0 1.5px var(--gold);font-family:'Frank Ruhl Libre',serif;font-weight:900;font-size:22px;color:var(--gold-2)}
+.step h3{font-size:clamp(24px,2.4vw,32px)}
+.step p{color:rgba(246,241,231,.75);font-size:17.5px;margin-top:8px;max-width:600px}
+
+/* About */
+.about{background:var(--sand);overflow:clip}
+.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center}
+.portrait{position:relative}
+.portrait .ph{border-radius:24px 24px 160px 24px;overflow:hidden;aspect-ratio:4/5;box-shadow:var(--shadow)}
+.portrait .ph img{width:100%;height:100%;object-fit:cover}
+.story-btn{position:absolute;bottom:-26px;left:-20px;display:flex;align-items:center;gap:14px;background:var(--navy);color:var(--ivory);border-radius:18px;padding:12px 18px 12px 12px;box-shadow:var(--shadow);text-align:right;max-width:290px}
+.story-btn .thumb{position:relative;width:62px;height:84px;border-radius:12px;overflow:hidden;flex:none}
+.story-btn .thumb img{width:100%;height:100%;object-fit:cover}
+.story-btn .thumb .ico{position:absolute;inset:0;margin:auto;width:24px;height:24px;color:#fff;filter:drop-shadow(0 2px 4px rgba(0,0,0,.6))}
+.story-btn b{display:block;font-family:'Frank Ruhl Libre',serif;font-size:18px;line-height:1.3}
+.story-btn small{color:var(--gold-2);font-size:13px}
+.mag-about{position:absolute;width:150px;top:-40px;right:-40px;rotate:24deg;filter:drop-shadow(0 20px 22px rgba(8,16,30,.35))}
+.about blockquote{font-family:'Frank Ruhl Libre',serif;font-size:clamp(24px,2.6vw,34px);font-weight:700;line-height:1.35;border-right:3px solid var(--gold);padding-right:22px;margin:6px 0 24px}
+.about blockquote span{color:var(--gold-d)}
+.about p{font-size:17.5px;margin-bottom:14px;max-width:640px}
+.creds{list-style:none;display:grid;gap:10px;margin-top:22px}
+.creds li{display:flex;gap:12px;align-items:flex-start;font-size:16px}
+.creds .ico{color:var(--teal);margin-top:3px;width:20px;height:20px}
+.sign{margin-top:24px;font-family:'Frank Ruhl Libre',serif;font-size:22px;font-weight:700}
+.sign small{display:block;font-family:'Heebo',sans-serif;font-size:14px;color:var(--muted);font-weight:400}
+
+/* Film band */
+.film{background:var(--navy-0);color:var(--ivory);overflow:clip}
+.film-grid{position:relative;display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.triad{font-family:'Frank Ruhl Libre',serif;font-weight:900;font-size:clamp(46px,6vw,88px);line-height:1.08}
+.triad span{display:block}
+.triad span:nth-child(2){color:var(--gold-2)}
+.triad span:nth-child(3){color:var(--teal-l)}
+.film p:not(.triad){color:rgba(246,241,231,.72);font-size:18px;margin-top:20px;max-width:440px}
+.film-frame{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:16/9;box-shadow:0 40px 90px -30px rgba(0,0,0,.9),0 0 0 1px rgba(201,163,106,.3);cursor:pointer;display:block;width:100%}
+.film-frame video{width:100%;height:100%;object-fit:cover}
+.film-frame .play{top:50%;left:50%;translate:-50% -50%;width:76px;height:76px}
+.film-frame .play .ico{width:30px;height:30px}
+
+/* Who */
+.who-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.who{border-radius:22px;padding:30px;background:var(--paper);box-shadow:inset 0 0 0 1px var(--line);transition:translate .35s,box-shadow .35s}
+.who:hover{translate:0 -6px;box-shadow:inset 0 0 0 1px var(--gold),0 24px 40px -26px rgba(8,16,30,.5)}
+.who .w-ico{width:56px;height:56px;border-radius:14px;display:grid;place-items:center;background:var(--navy);color:var(--gold-2);margin-bottom:18px}
+.who .w-ico .ico{width:28px;height:28px}
+.who h3{font-size:26px}
+.who p{color:var(--muted);margin-top:8px;font-size:16.5px}
+
+/* Learn */
+.learn-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.post{border-radius:20px;padding:26px 24px;background:var(--paper);box-shadow:inset 0 0 0 1px var(--line);display:flex;flex-direction:column;min-height:230px;transition:box-shadow .3s,translate .3s}
+.post:hover{translate:0 -4px;box-shadow:inset 0 0 0 1px var(--gold)}
+.post small{color:var(--teal-d);font-weight:700;font-size:13px}
+.post b{font-family:'Frank Ruhl Libre',serif;font-size:21px;line-height:1.35;margin-top:10px}
+.post span{margin-top:auto;padding-top:16px;font-weight:700;font-size:15px;color:var(--gold-d)}
+.post.calc{background:var(--navy);color:var(--ivory)}
+.post.calc small{color:var(--teal-l)}
+.post.calc span{color:var(--gold-2)}
+
+/* FAQ */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}
+.qa details{border-bottom:1px solid var(--line)}
+.qa summary{list-style:none;cursor:pointer;padding:22px 0;font-weight:700;font-size:19px;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary i{flex:none;width:30px;height:30px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--gold);position:relative}
+.qa summary i::before,.qa summary i::after{content:"";position:absolute;inset:50% 8px auto;height:2px;margin-top:-1px;background:var(--gold-d)}
+.qa summary i::after{transform:rotate(90deg);transition:transform .35s}
+.qa details[open] summary i::after{transform:none}
+.qa details p{padding:0 0 22px;color:var(--muted);font-size:17px;max-width:680px}
+
+/* Contact */
+.contact{background:radial-gradient(1000px 600px at 20% 30%,#1E3456,var(--navy-1) 60%,var(--navy-0));color:var(--ivory);overflow:clip}
+.contact-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+.contact h2{font-size:clamp(36px,4.8vw,66px)}
+.contact .lead{margin:22px 0 26px}
+.channels{display:grid;gap:12px;margin-top:10px}
+.channels a,.channels span{display:flex;align-items:center;gap:14px;font-size:17px}
+.channels .c-ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(246,241,231,.07);color:var(--gold-2)}
+.channels .c-ico .ico{width:22px;height:22px}
+.channels .c-ico.wa{background:var(--wa);color:#fff}
+.form-card{background:var(--paper);color:var(--ink);border-radius:26px;padding:34px;box-shadow:0 40px 80px -30px rgba(0,0,0,.8)}
+.form-card h3{font-size:30px}
+.form-card form > p{color:var(--muted);margin:6px 0 20px}
+.field{display:block;margin-bottom:14px}
+.field span{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
+.field input,.field select{width:100%;font:inherit;padding:14px 16px;border-radius:12px;border:1.5px solid var(--line);background:#fff;color:var(--ink);outline:none;transition:border-color .2s}
+.field input:focus,.field select:focus{border-color:var(--gold)}
+.form-card .btn{width:100%;margin-top:6px}
+.secure{display:flex;gap:8px;align-items:center;justify-content:center;margin-top:14px;font-size:13.5px;color:var(--muted)}
+.secure .ico{width:16px;height:16px;color:var(--teal)}
+.form-thanks{display:none;text-align:center;padding:40px 10px}
+.form-thanks .ico{width:56px;height:56px;color:var(--teal);margin:0 auto 12px}
+.sent form{display:none}
+.sent .form-thanks{display:block}
+.form-error{margin-top:12px;color:#B3261E;font-weight:500;font-size:15px}
+
+/* Footer */
+.footer{background:var(--navy-0);color:rgba(246,241,231,.65);padding:46px 0 34px;font-size:14.5px;border-top:1px solid rgba(201,163,106,.18)}
+.footer-in{display:flex;align-items:flex-start;justify-content:space-between;gap:30px;flex-wrap:wrap}
+.footer img{height:46px;width:auto}
+.footer nav{display:flex;gap:20px;flex-wrap:wrap}
+.footer a:hover{color:var(--gold-2)}
+.disclaimer{margin-top:24px;font-size:12.5px;color:rgba(246,241,231,.45);max-width:860px}
+
+/* Mobile bar & lightbox */
+.mbar{display:none}
+.lightbox{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100%;height:100%;display:none;place-items:center}
+.lightbox[open]{display:grid}
+.lightbox::backdrop{background:rgba(5,8,16,.9);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.lightbox video{max-width:94vw;max-height:88vh;border-radius:18px;background:#000}
+.lb-close{position:fixed;top:20px;left:20px;width:50px;height:50px;border-radius:50%;background:var(--ivory);color:var(--navy);font-size:26px;line-height:1;display:grid;place-items:center}
+
+html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending [data-hero]{opacity:0}
+.fx-off,.fx-off *{animation-play-state:paused!important}
+
+@media (max-width:1180px){
+  .nav a:nth-child(n+5){display:none}
+  .learn-grid{grid-template-columns:1fr 1fr}
+  .lrow{grid-template-columns:56px minmax(0,1fr) 88px 112px}
+  .lrow span:nth-child(3){display:none}
+  .mag-hero{display:none}
+}
+@media (max-width:860px){
+  :root{--hdr:64px;--promo:34px}
+  body{font-size:16px}
+  .promo{font-size:12.5px;gap:8px;padding:0 10px}
+  .promo .opt{display:none}
+  .nav{display:none}
+  .logo,.logo img{height:42px}
+  .bar-in{gap:10px}
+  .bar .btn{padding:10px 14px;font-size:15px}
+  .icon-btn{width:42px;height:42px}
+  .hero{padding:calc(var(--hdr) + var(--promo) + 26px) 0 60px;text-align:center}
+  .hero-grid{grid-template-columns:1fr;gap:0}
+  .hero-text{display:contents}
+  .hero .eyebrow{order:1;justify-self:center;margin-bottom:18px;font-size:14px}
+  .eyebrow .opt{display:none}
+  .hero h1{order:2;font-size:clamp(34px,9.6vw,48px)}
+  .hero .cta-row{order:3;margin-top:22px}
+  .hero-visual{order:4;padding:34px 22px 6px}
+  .hero .lead{order:5;margin:22px auto 0;font-size:17px}
+  .hero .trust{order:6}
+  .cta-row{justify-content:center}
+  .cta-row .btn{width:100%}
+  .hero .cta-row .btn-line{display:none}
+  .wa-link{display:inline-flex;align-items:center;gap:6px;color:var(--ivory);font-weight:700;text-decoration:underline;text-underline-offset:4px}
+  .wa-link .ico{width:18px;height:18px;color:var(--wa)}
+  .hero .cta-note{order:3;font-size:14px}
+  .trust{justify-content:center;gap:8px 16px;font-size:14px;margin-top:18px}
+  .frame{width:min(310px,78vw)}
+  .finding{left:-14px;top:6%;width:172px;padding:12px 14px;text-align:right}
+  .finding .num{font-size:24px}
+  .finding small{font-size:12px}
+  .statcard{right:-14px;top:40%;bottom:auto;width:146px;padding:12px 14px;text-align:right}
+  .statcard b{font-size:30px}
+  .statcard small{font-size:12px}
+  .coin-a{width:64px;right:6%}
+  .mag-hero,.coin-c{display:none}
+  .stat-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 10px}
+  .stat{padding:4px 10px}
+  .stat:nth-child(-n+3){border:0}
+  .stat:nth-child(-n+2){grid-column:1/-1;text-align:center}
+  .stat:nth-child(-n+2) b{justify-content:center!important}
+  .stat b{font-size:40px}
+  .scan-grid{grid-template-columns:1fr;gap:16px;padding:84px 0 40px}
+  .scan-copy{text-align:center}
+  .scan-copy h2{font-size:32px}
+  .scan-copy .kicker,.scan-copy > p,.scan-copy .flag-list{display:none}
+  .found-count{margin:16px auto 0;padding:10px 16px}
+  .found-count b{font-size:34px}
+  .ledger{padding:16px 14px 12px;font-size:13.5px}
+  .lrow{grid-template-columns:minmax(0,1fr) 74px 86px;height:clamp(24px,3.6svh,32px);padding:0 6px;gap:6px}
+  .lrow span:nth-child(1),.lrow span:nth-child(3){display:none}
+  .lrow.head{height:28px}
+  .lrow .flag{font-size:10.5px;padding:2px 6px}
+  .ledger::before{background:repeating-linear-gradient(180deg,transparent 0 31px,rgba(20,35,59,.06) 31px 32px)}
+  .lens{--L:120px}
+  .lens-handle{height:62px;width:11px}
+  .compare .cards{grid-template-columns:1fr;gap:14px}
+  .plus{justify-self:center;width:52px;height:52px;font-size:30px}
+  .cmp-card{padding:26px 22px}
+  .svc{grid-template-columns:1fr;gap:16px}
+  .svc-tabs{position:static;display:flex;overflow-x:auto;gap:8px;margin:0 -20px;padding:0 20px 4px;scrollbar-width:none}
+  .svc-tabs::-webkit-scrollbar{display:none}
+  .svc-tab{flex:none;padding:10px 14px;font-size:15px;box-shadow:inset 0 0 0 1px rgba(246,241,231,.15)}
+  .svc-tab[aria-selected="true"]{box-shadow:inset 0 0 0 1.5px var(--gold)}
+  .svc-tab i{width:auto}
+  .svc-panel{min-height:0;padding:26px 20px}
+  .svc-cols{grid-template-columns:1fr;gap:12px}
+  .ye-grid{grid-template-columns:1fr;gap:30px;text-align:center}
+  .ye-grid p{margin-inline:auto;font-size:17px}
+  .ye-chips{justify-content:center}
+  .coins-obj{width:96px;left:-10px;bottom:-20px}
+  .case-grid{grid-template-columns:1fr;gap:16px}
+  .case-video{min-height:0;aspect-ratio:9/14}
+  .receipt{display:none}
+  .steps{padding-right:70px}
+  .rail{right:24px}
+  .roll{right:0;width:48px}
+  .step::before{right:-70px;width:48px;height:48px;font-size:18px}
+  .about-grid,.film-grid,.faq-grid,.contact-grid{grid-template-columns:1fr;gap:40px}
+  .portrait{max-width:340px;margin-inline:auto}
+  .story-btn{left:50%;translate:-50% 0;bottom:-30px;width:max-content;max-width:92%}
+  .mag-about{width:100px;right:-16px;top:-26px}
+  .about-copy{padding-top:20px}
+  .film-grid{text-align:center}
+  .film p{margin-inline:auto}
+  .who-grid{grid-template-columns:1fr;gap:14px}
+  .learn-grid{grid-template-columns:1fr;gap:12px}
+  .post{min-height:0}
+  .form-card{padding:26px 20px}
+  .footer-in{flex-direction:column;align-items:center;text-align:center}
+  .footer nav{justify-content:center}
+  .disclaimer{text-align:center}
+  body{padding-bottom:78px}
+  .mbar{display:flex;position:fixed;z-index:70;inset:auto 10px 10px;gap:8px;padding:8px;border-radius:18px;background:rgba(246,241,231,.96);box-shadow:0 16px 40px -12px rgba(8,16,30,.6);transition:transform .45s cubic-bezier(.3,1.2,.5,1)}
+  .mbar.hide{transform:translateY(130%)}
+  .mbar .btn{flex:1;padding:13px 10px;font-size:16px}
+  .mbar .sq{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;flex:none}
+  .mbar .sq .ico{width:24px;height:24px}
+  .mbar .sq.wa{background:var(--wa);color:#fff}
+  .mbar .sq.ph{background:var(--navy);color:var(--ivory)}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-dot" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2" fill="currentColor"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2.6a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.7-1.2A9.4 9.4 0 1 0 12 2.6z" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M8.8 7.6c.3-.1.6 0 .7.3l.8 1.9c.1.3 0 .5-.1.7l-.6.7c.6 1.2 1.6 2.2 2.8 2.8l.7-.6c.2-.2.5-.2.7-.1l1.9.8c.3.1.4.4.3.7-.3 1-1.2 1.6-2.2 1.5-3.2-.4-5.7-2.9-6.1-6.1-.1-1 .5-1.9 1.5-2.2z" fill="currentColor"/></symbol>
+  <symbol id="i-call" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21.5s-7-6.3-7-11.7a7 7 0 0 1 14 0c0 5.4-7 11.7-7 11.7z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9.8" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.3v13.4L19 12z" fill="currentColor"/></symbol>
+  <symbol id="i-lens" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2.8l7.5 3v6c0 4.6-3.2 8-7.5 9.4C7.7 19.8 4.5 16.4 4.5 11.8v-6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.8 12l2.2 2.2 4.4-4.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 10.5V7.8a4 4 0 0 1 8 0v2.7" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M7.5 15.5l4-4.5 3 3 5-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5M8 7.5h8M8 11h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2.2l2.1 11.2a1.6 1.6 0 0 0 1.6 1.3h8.4a1.6 1.6 0 0 0 1.6-1.2L21 8H6.1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.5" cy="20" r="1.5" fill="currentColor"/><circle cx="17.5" cy="20" r="1.5" fill="currentColor"/></symbol>
+  <symbol id="i-bank" viewBox="0 0 24 24"><path d="M3 9.5L12 4l9 5.5M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20.5h18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11l8-6.5 8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24"><path d="M4 21V5.5L13 3v18M13 8.5l7 2V21M2.5 21h19M7.5 8h2M7.5 11.5h2M7.5 15h2M16 13.5h1.5M16 17h1.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-calc" viewBox="0 0 24 24"><rect x="5" y="2.5" width="14" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 6.5h8M8.5 11h.01M12 11h.01M15.5 11h.01M8.5 14.5h.01M12 14.5h.01M15.5 14.5h.01M8.5 18h.01M12 18h.01M15.5 18h.01" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+</svg>
+
+<header class="hdr" id="hdr">
+  <div class="promo">
+    <span class="pulse" aria-hidden="true"></span>
+    <span><b>בדיקת ספרים לפני סוף השנה</b><span class="opt"> · 17 מקומות בלבד עד 20.12</span></span>
+    <a href="#yearend">לפרטים</a>
+  </div>
+  <div class="bar">
+    <div class="wrap bar-in">
+      <a class="logo" href="#top" aria-label="E.S המרכז לניהול ובקרה חשבונאית, לעמוד הבית"><img class="lg-light" src="assets/img/logo-light.webp" alt="E.S המרכז לניהול ובקרה חשבונאית"><img class="lg-dark" src="assets/img/logo-dark.webp" alt=""></a>
+      <nav class="nav" aria-label="ניווט ראשי">
+        <a href="#services">השירותים</a>
+        <a href="#scan">איך בודקים</a>
+        <a href="#cases">מהשטח</a>
+        <a href="#about">אודות</a>
+        <a href="#learn">מרכז למידה</a>
+        <a href="#contact">צור קשר</a>
+      </nav>
+      <div class="bar-actions">
+        <a class="icon-btn" href="https://wa.me/972522457117?text=%D7%94%D7%99%D7%99%20%D7%90%D7%A1%D7%AA%D7%A8%2C%20%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%A1%D7%93%D7%A8%20%D7%95%D7%91%D7%A7%D7%A8%D7%94%20%D7%91%D7%A2%D7%A1%D7%A7%20%D7%A9%D7%9C%D7%99" target="_blank" rel="noopener" aria-label="וואטסאפ"><svg class="ico"><use href="#i-wa"/></svg></a>
+        <a class="btn btn-gold" href="#contact">לבדיקת חוסן</a>
+      </div>
+    </div>
+    <div class="progress"></div>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="fx bg-fx"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <span class="eyebrow" data-hero><svg class="ico"><use href="#i-shield"/></svg><span>בקרה פנימית <span class="opt">חיצונית ובלתי תלויה </span>לעסקים ולמשפחות</span></span>
+      <h1 data-split="hero">רואה החשבון שלך מדווח על העבר. <span class="line2">אנחנו שומרים לך <span class="hl">על העתיד.</span></span></h1>
+      <p class="lead" data-hero>עסקים רבים מאבדים מאות אלפי שקלים בשנה, בלי לדעת על זה. <b>אנחנו בודקים את הספרים, את הבנקים ואת הרכש, ועוצרים את הכסף שדולף בשקט.</b></p>
+      <div class="cta-row" data-hero>
+        <a class="btn btn-gold btn-xl" href="#contact">לבדיקת חוסן לעסק שלי <span class="arrow">←</span></a>
+        <a class="btn btn-line btn-xl" href="https://wa.me/972522457117?text=%D7%94%D7%99%D7%99%20%D7%90%D7%A1%D7%AA%D7%A8%2C%20%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%A1%D7%93%D7%A8%20%D7%95%D7%91%D7%A7%D7%A8%D7%94%20%D7%91%D7%A2%D7%A1%D7%A7%20%D7%A9%D7%9C%D7%99" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>דברו איתי בוואטסאפ</a>
+      </div>
+      <p class="cta-note" data-hero>מתחילים בשיחת היכרות: מה מטריד אותך, ואיפה כדאי לבדוק קודם. <a class="wa-link" href="https://wa.me/972522457117?text=%D7%94%D7%99%D7%99%20%D7%90%D7%A1%D7%AA%D7%A8%2C%20%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%A1%D7%93%D7%A8%20%D7%95%D7%91%D7%A7%D7%A8%D7%94%20%D7%91%D7%A2%D7%A1%D7%A7%20%D7%A9%D7%9C%D7%99" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>או בוואטסאפ</a></p>
+      <ul class="trust" data-hero>
+        <li><svg class="ico"><use href="#i-check"/></svg>מעל 30 שנות ניסיון</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>מאות עסקים שליווינו</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>לא מחליפים רו״ח, משלימים אותו</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>סודיות מלאה</li>
+      </ul>
+    </div>
+    <div class="hero-visual">
+      <div class="frame">
+        <div class="frame-in">
+          <video class="inview" src="assets/video/esther-loop.mp4" poster="assets/video/esther-loop.webp" muted loop playsinline preload="auto" autoplay></video>
+          <div class="nameplate"><b>אסתר שפורקר</b><small>מייסדת המרכז לניהול ובקרה חשבונאית</small></div>
+        </div>
+        <div class="card-float finding">
+          <span class="tag"><svg class="ico"><use href="#i-lens"/></svg>ממצא מהשטח</span>
+          <span class="num">580,340 ₪</span>
+          <small>שיקים דחויים והוצאות מוכרות שלא נרשמו בספרים</small>
+        </div>
+        <div class="card-float statcard"><b>97%</b><small>מהעסקים שבדקנו נמצאו בהם חוסרים ואי סדרים</small></div>
+        <div class="obj coin-a"><img src="assets/img/coin.webp" alt=""></div>
+        <div class="obj coin-b"><img src="assets/img/coin.webp" alt=""></div>
+        <div class="obj coin-c"><img src="assets/img/coin.webp" alt=""></div>
+        <div class="obj mag-hero"><img src="assets/img/magnifier.webp" alt=""></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stats paper-bg" aria-label="במספרים">
+  <div class="fx"></div>
+  <div class="wrap stat-grid">
+    <div class="stat" data-reveal><b><span data-count="97">97</span><em>%</em></b><p>מהעסקים שבדקנו נמצאו בהם חוסרים ואי סדרים</p></div>
+    <div class="stat" data-reveal><b style="direction:rtl;justify-content:flex-start"><em>מעל</em> <span data-count="1000000" data-fmt>1,000,000</span> <em>₪</em></b><p>בהוצאות שלא נרשמו, אצל יזם נדל״ן אחד</p></div>
+    <div class="stat" data-reveal><b style="direction:rtl;justify-content:flex-start"><em>מעל</em> <span data-count="30">30</span></b><p>שנות ניסיון בתחום הכספים, ניהול והבראת עסקים</p></div>
+    <div class="stat" data-reveal><b style="direction:rtl;justify-content:flex-start">מאות</b><p>עסקים שליווינו להצלחה, מאז 2017</p></div>
+  </div>
+</section>
+
+<section class="scan navy-bg" id="scan">
+  <div class="scan-pin">
+    <div class="fx bg-fx"></div>
+    <div class="wrap scan-grid">
+      <div class="scan-copy">
+        <span class="kicker">איך בודקים</span>
+        <h2 data-split>רואים את מה שאחרים <span class="hl">מפספסים.</span></h2>
+        <p>כל תנועה לבד נראית תקינה. רק ההתאמה בין הכרטסות, הבנקים והספקים חושפת את הכסף שדולף בשקט.</p>
+        <div class="found-count"><b data-found>5</b><span>ממצאים בכרטסת<br>שנבדקה עכשיו מול העיניים שלכם</span></div>
+        <ul class="flag-list" aria-hidden="true">
+          <li data-fl="0">כפילות</li><li data-fl="1">ספק כפול</li><li data-fl="2">מע״מ תשומות שלא נדרש</li><li data-fl="3">סיווג שגוי</li><li data-fl="4">אין חשבונית</li>
+        </ul>
+      </div>
+      <div class="ledger-wrap">
+        <div class="ledger" id="ledger">
+          <div class="ledger-title"><b>כרטסת ספקים · רבעון 3</b><small>דוגמה להמחשה</small></div>
+          <div class="lrow head"><span>תאריך</span><span>פרטים</span><span>אסמכתא</span><span>סכום ₪</span><span>בקרה</span></div>
+          <div class="lrow"><span>02.07</span><span>שכירות משרד</span><span>1102</span><span>9,800.00</span><span></span></div>
+          <div class="lrow"><span>04.07</span><span>דפוס והדפסות בע״מ</span><span>4471</span><span>3,540.00</span><span></span></div>
+          <div class="lrow" data-flag="0"><span>04.07</span><span>דפוס והדפסות בע״מ</span><span>4471</span><span>3,540.00</span><em class="flag">כפילות</em></div>
+          <div class="lrow"><span>09.07</span><span>חברת חשמל</span><span>8820</span><span>1,214.60</span><span></span></div>
+          <div class="lrow"><span>15.07</span><span>א.ב שיווק ופרסום בע״מ</span><span>2093</span><span>6,200.00</span><span></span></div>
+          <div class="lrow" data-flag="1"><span>18.07</span><span>א. ב. שיווק ופרסום</span><span>2107</span><span>6,200.00</span><em class="flag">ספק כפול</em></div>
+          <div class="lrow"><span>22.07</span><span>ציוד משרדי</span><span>3315</span><span>842.30</span><span></span></div>
+          <div class="lrow" data-flag="2"><span>03.08</span><span>מחשבים ותוכנה</span><span>5560</span><span>12,980.00</span><em class="flag">מע״מ לא נדרש</em></div>
+          <div class="lrow"><span>11.08</span><span>שירותי ניקיון</span><span>7741</span><span>1,600.00</span><span></span></div>
+          <div class="lrow" data-flag="3"><span>19.08</span><span>רכב חברה, אחזקה</span><span>6012</span><span>4,350.00</span><em class="flag">סיווג שגוי</em></div>
+          <div class="lrow"><span>02.09</span><span>ייעוץ משפטי</span><span>9104</span><span>5,000.00</span><span></span></div>
+          <div class="lrow" data-flag="4"><span>14.09</span><span>חומרי גלם · ללא חשבונית</span><span>—</span><span>18,400.00</span><em class="flag">אין חשבונית</em></div>
+          <div class="ledger-note">הנתונים בכרטסת להמחשה בלבד, ואינם של לקוח אמיתי.</div>
+        </div>
+        <div class="lens" aria-hidden="true"><div class="lens-view"><div class="lens-clone"></div></div><span class="lens-handle"></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="compare sec paper-bg">
+  <div class="fx"></div>
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="kicker">הגנה כפולה</span>
+      <h2 data-split>לא מחליפים את רואה החשבון. <span class="hl">משלימים אותו.</span></h2>
+      <p data-reveal>הוא מדווח על מה שכבר קרה. אנחנו שומרים על מה שיקרה.</p>
+    </div>
+    <div class="cards">
+      <div class="cmp-card cmp-past" data-card>
+        <h3>רואה החשבון שלך <small>העבר</small></h3>
+        <ul>
+          <li><svg class="ico"><use href="#i-dot"/></svg>מגיש דוחות שנתיים והצהרות לרשויות המס</li>
+          <li><svg class="ico"><use href="#i-dot"/></svg>עובד על הנתונים שהוזנו לו בספרים</li>
+          <li><svg class="ico"><use href="#i-dot"/></svg>מסתכל על העבר, אחרי שהשנה נסגרה</li>
+        </ul>
+      </div>
+      <div class="plus" aria-hidden="true">+</div>
+      <div class="cmp-card cmp-future" data-card>
+        <h3>הבקרה שלנו <small>העתיד</small></h3>
+        <ul>
+          <li><svg class="ico"><use href="#i-check"/></svg>בודקת כרטסות, יתרות, בנקים ותהליכי רכש</li>
+          <li><svg class="ico"><use href="#i-check"/></svg>מחפשת את מה שלא רואים: חוסרים, כפילויות וחריגות</li>
+          <li><svg class="ico"><use href="#i-check"/></svg>עובדת בזמן אמת, כשעוד אפשר לתקן ולחסוך</li>
+        </ul>
+      </div>
+    </div>
+    <p class="compare-note" data-reveal>חברות גדולות מחזיקות מחלקת בקרה פנימית. עכשיו גם לעסק שלך יש את ההגנה הזו, <span class="gold">בלי לפתוח מחלקה שלמה.</span></p>
+  </div>
+</section>
+
+<section class="services sec navy-bg" id="services">
+  <div class="fx bg-fx"></div>
+  <div class="wrap dark">
+    <div class="sec-head">
+      <span class="kicker">השירותים</span>
+      <h2 data-split>בקרה פנימית <span class="hl">להמראה עסקית</span> ומשפחתית.</h2>
+      <p data-reveal>חמישה תחומי בקרה. כל אחד מהם הוא שכבת הגנה על הכסף שלך.</p>
+    </div>
+    <div class="svc">
+      <div class="svc-tabs" role="tablist" aria-label="השירותים">
+        <button class="svc-tab" role="tab" aria-selected="true" aria-controls="p0" id="t0"><i>01</i>בקרה חשבונאית</button>
+        <button class="svc-tab" role="tab" aria-selected="false" aria-controls="p1" id="t1"><i>02</i>בקרה עסקית</button>
+        <button class="svc-tab" role="tab" aria-selected="false" aria-controls="p2" id="t2"><i>03</i>בקרת רכש</button>
+        <button class="svc-tab" role="tab" aria-selected="false" aria-controls="p3" id="t3"><i>04</i>בקרה על הבנקים</button>
+        <button class="svc-tab" role="tab" aria-selected="false" aria-controls="p4" id="t4"><i>05</i>הגנה על ההון המשפחתי</button>
+      </div>
+      <div class="svc-panels">
+        <div class="svc-panel" role="tabpanel" id="p0" aria-labelledby="t0">
+          <span class="p-ico"><svg class="ico"><use href="#i-lens"/></svg></span>
+          <h3>בקרה חשבונאית, <span>לחוסן שלך</span></h3>
+          <p>סקירה מעמיקה לספרי העסק ולרישומי הנהלת החשבונות, כדי לאתר טעויות רישום וחיוב, חוסרים, כפילויות ותשלומים שגויים.</p>
+          <div class="svc-cols"><div><b>מה בודקים</b><p>כרטסות, לשלמות ההוצאות וההכנסות ולנכונות המידע. עוצרים זליגת כספים בזמן אמת.</p></div><div><b>התוצאה</b><p>חיסכון כספי מוכח, מחשיפת תשלומי מס מיותרים, טעויות בתשלומים או מידע חסר.</p></div></div>
+          <a class="btn btn-gold" href="#contact">רוצה שקט נפשי <span class="arrow">←</span></a>
+        </div>
+        <div class="svc-panel" role="tabpanel" id="p1" aria-labelledby="t1">
+          <span class="p-ico"><svg class="ico"><use href="#i-chart"/></svg></span>
+          <h3>בקרה עסקית, <span>לעתיד הבטוח שלך</span></h3>
+          <p>ליווי בעלי עסקים להצלחה ולשליטה ניהולית. כשהמספרים בשליטה, העסק יכול לצמוח.</p>
+          <div class="svc-cols"><div><b>מה בודקים</b><p>מנתחים דוחות כספיים, מבצעים התאמת כרטסות, בונים תזרים מזומנים ומייעלים תהליכי עבודה.</p></div><div><b>התוצאה</b><p>אסטרטגיה שמקדמת את העסק, משפרת את תזרים המזומנים ומייצרת צמיחה.</p></div></div>
+          <a class="btn btn-gold" href="#contact">רוצה ביטחון <span class="arrow">←</span></a>
+        </div>
+        <div class="svc-panel" role="tabpanel" id="p2" aria-labelledby="t2">
+          <span class="p-ico"><svg class="ico"><use href="#i-cart"/></svg></span>
+          <h3>בקרת רכש, <span>היעילות שלך</span></h3>
+          <p>בקרה על תהליך הרכש מונעת הפסדים, סיכונים, עיכובים וטובות הנאה.</p>
+          <div class="svc-cols"><div><b>מה בודקים</b><p>את כל התהליך מההזמנה ועד התשלום: מי מזמין ומי מאשר, הצעות מחיר, מחיר, איכות ואספקה, תלות בספקים ומעקב מלאי.</p></div><div><b>התוצאה</b><p>יעילות תפעולית, חיסכון, שקיפות ומניעת הונאות ומעילות.</p></div></div>
+          <a class="btn btn-gold" href="#contact">רוצה יעילות <span class="arrow">←</span></a>
+        </div>
+        <div class="svc-panel" role="tabpanel" id="p3" aria-labelledby="t3">
+          <span class="p-ico"><svg class="ico"><use href="#i-bank"/></svg></span>
+          <h3>בקרה על הבנקים, <span>קו ההגנה הראשון שלך</span></h3>
+          <p>בקרה על הוצאת הכספים בעסק: משיכות, הרשאות, ריביות ועוד.</p>
+          <div class="svc-cols"><div><b>מה בודקים</b><p>את תהליך התשלומים מההתחלה ועד הסוף: אישור חשבוניות, הפרדת סמכויות והרשאות, מי חותם, התאמות בנק וכרטיסי אשראי.</p></div><div><b>התוצאה</b><p>מניעת ניצול לרעה של הרשאות וחתימות. כל שקל שיוצא מתועד ומאושר.</p></div></div>
+          <a class="btn btn-gold" href="#contact">רוצה שקיפות <span class="arrow">←</span></a>
+        </div>
+        <div class="svc-panel" role="tabpanel" id="p4" aria-labelledby="t4">
+          <span class="p-ico"><svg class="ico"><use href="#i-home"/></svg></span>
+          <h3>הגנה על ההון המשפחתי, <span>המבקרת האישית שלך</span></h3>
+          <p>כלי הבקרה המקצועיים מהעולם העסקי, ישר אל ההון המשפחתי שלך, כדי שאף שקל לא ייפול בין הכיסאות.</p>
+          <div class="svc-cols"><div><b>מה בודקים</b><p>חשבונות בנק, עמלות, ריביות, הלוואות ומשכנתאות. תיקי ביטוח והשקעות ודמי ניהול. בדיקה אסטרטגית לפרישה שקטה ובטוחה.</p></div><div><b>התוצאה</b><p>חיסכון כספי שנשאר במשפחה, במקום להפוך לכסף אבוד.</p></div></div>
+          <a class="btn btn-gold" href="#contact">עתיד בטוח למשפחה שלי <span class="arrow">←</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="yearend" id="yearend">
+  <div class="fx bg-fx"></div>
+  <img class="coins-obj" src="assets/img/coins.webp" alt="">
+  <div class="wrap ye-grid">
+    <div>
+      <span class="kicker" style="color:var(--navy)">מבצע לפני סגירת השנה</span>
+      <h2 data-split>בדיקת ספרים לעצמאים ולחברות, <span class="hl">לפני שהשנה נסגרת.</span></h2>
+      <p data-reveal>כשעוד אפשר לרשום, לתקן ולחסוך. בודקים 3 חודשי כרטסת ומתמקדים בהוצאות ובספקים, שם יושב רוב הכסף שדולף.</p>
+      <div class="ye-chips" data-reveal><span>17 מקומות בלבד</span><span>עד 20.12</span><span>דוח תוך 7 עד 10 ימי עבודה</span></div>
+      <a class="btn btn-navy btn-xl" href="#contact" data-reveal>לפרטים ולהזמנת הבדיקה <span class="arrow">←</span></a>
+    </div>
+    <div class="ticket" data-card>
+      <small>מחיר מבצע</small>
+      <span class="price">2,777 ₪ <span>+ מע״מ</span></span>
+      <hr>
+      <ul>
+        <li><svg class="ico"><use href="#i-check"/></svg>בדיקת כרטסות ויתרות</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>דוח ממצאים והמלצות</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>שיחת סיכום אישית של 30 דקות</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="cases sec paper-bg" id="cases">
+  <div class="fx"></div>
+  <img class="receipt receipt-a" src="assets/img/receipt.webp" alt="">
+  <img class="receipt receipt-b" src="assets/img/receipt.webp" alt="">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">מהשטח</span>
+      <h2 data-split>מה מוצאים <span class="hl">בספרים.</span></h2>
+      <p data-reveal>מקרים אמיתיים מ־30 שנות עבודה. בכל אחד מהם, כל תנועה לבד נראתה תקינה.</p>
+    </div>
+    <div class="case-grid">
+      <article class="case" data-card>
+        <span class="quote">״שכחתי לרשום את המסמכים האלה״</span>
+        <span class="big"><span data-count="580340" data-fmt>580,340</span> <em>₪</em></span>
+        <span class="what">שלא נרשמו בספרים</span>
+        <p>שיקים דחויים שלא נרשמו, והוצאות מוכרות שנשכחו.</p>
+        <span class="caught"><b>מה תפס את זה:</b> התאמות בכרטסות הספקים.</span>
+      </article>
+      <article class="case" data-card>
+        <span class="quote">משכורת שהגיעה לפנסיה</span>
+        <span class="big"><span data-count="32500" data-fmt>32,500</span> <em>₪</em></span>
+        <span class="what">משכורת שהועברה למקום הלא נכון</span>
+        <p>המשכורת של מהנדס בחברה הועברה בטעות לחברת הביטוח, כאילו הייתה הפקדה לפנסיה. אחרי שאיתרנו את הטעות, הכסף הוחזר לחברה.</p>
+        <span class="caught"><b>מה תפס את זה:</b> התאמה בין הכרטסות.</span>
+      </article>
+      <button class="case-video" data-video="#v-esther" aria-label="ניגון: אסתר מספרת">
+        <video id="v-esther" class="inview" src="assets/video/esther-60s.mp4" poster="assets/video/esther-60s.webp" muted loop playsinline preload="none"></video>
+        <span class="play"><svg class="ico"><use href="#i-play"/></svg></span>
+        <span class="vmeta"><b>״ועדיין מצאתי עשרות ומאות אלפים״</b><small>אסתר מספרת · דקה</small></span>
+      </button>
+    </div>
+    <p class="cases-note">המקרים אמיתיים. פרטים מזהים הוסרו.</p>
+  </div>
+</section>
+
+<section class="process sec navy-bg">
+  <div class="fx bg-fx"></div>
+  <div class="wrap dark">
+    <div class="sec-head center">
+      <span class="kicker">איך זה עובד</span>
+      <h2 data-split>מהשיחה הראשונה <span class="hl">ועד השקט הנפשי.</span></h2>
+    </div>
+    <div class="steps">
+      <div class="rail"><i></i></div>
+      <img class="roll" src="assets/img/coin.webp" alt="">
+      <div class="step" data-n="1" data-reveal><h3>שיחת היכרות</h3><p>מבינים מה מטריד אותך ובאיזה תחום כדאי להתחיל: ספרים, בנקים, רכש או ההון המשפחתי.</p></div>
+      <div class="step" data-n="2" data-reveal><h3>העברת החומר</h3><p>כרטסות, דפי בנק ומסמכים, בהעברה מאובטחת. לפעמים נבקש כרטסת נגדית או פרטים נוספים.</p></div>
+      <div class="step" data-n="3" data-reveal><h3>הבדיקה</h3><p>בדיקת כרטסות ויתרות, התאמות ותהליכים. באחריות, במקצועיות ובסודיות מלאה.</p></div>
+      <div class="step" data-n="4" data-reveal><h3>דוח ממצאים ושיחת סיכום</h3><p>מסמך מסודר עם סכומים מדויקים: מה נמצא, מה לתקן, ואיך מונעים דליפות עתידיות.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="about sec" id="about">
+  <div class="wrap about-grid">
+    <div class="portrait" data-reveal>
+      <img class="mag-about" src="assets/img/magnifier.webp" alt="">
+      <div class="ph"><img src="assets/img/esther-portrait.webp" alt="אסתר שפורקר"></div>
+      <button class="story-btn" data-video="#v-girl">
+        <span class="thumb"><img src="assets/video/girl-story.webp" alt=""><svg class="ico"><use href="#i-play"/></svg></span>
+        <span><b>״הייתי בת שמונה.״</b><small>הסיפור שמאחורי הדיוק · 45 שניות</small></span>
+      </button>
+      <video id="v-girl" src="assets/video/girl-story.mp4" poster="assets/video/girl-story.webp" preload="none" playsinline hidden></video>
+    </div>
+    <div class="about-copy">
+      <span class="kicker">אודות</span>
+      <blockquote data-reveal>״הכסף שלך לא נעלם ביום אחד. <span>הוא דולף בשקט.״</span></blockquote>
+      <p data-reveal>אני אסתר שפורקר, מייסדת המרכז לניהול ובקרה חשבונאית מאז 2017. אני עובדת עם מספרים יותר מ־30 שנה, תמיד ישירות מול הבעלים והמנכ״לים, אלה שהכסף שלהם היה על השולחן.</p>
+      <p data-reveal>מצאתי טעויות, ייעלתי ושיקמתי עסקים, וחסכתי כספים בהיקף של עשרות מיליוני שקלים. בשנת 2007 נכנסתי לעסק המשפחתי שלנו בתקופת משבר כלכלי קשה ועם חובות כבדים, והחזרתי אותו לרווחיות מלאה.</p>
+      <ul class="creds" data-reveal>
+        <li><svg class="ico"><use href="#i-check"/></svg>הנהלת חשבונות סוג 3 עד מאזן, כולל ידע נרחב בחשבות שכר</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>הכשרה ותעודה בביקורת פנימית מטעם לשכת המבקרים הפנימיים בישראל (IIA), וחברה בלשכה</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>תעודת דירקטורים לחברות פרטיות, ציבוריות וממשלתיות</li>
+      </ul>
+      <p class="sign" data-reveal>אסתר שפורקר<small>המרכז לניהול ובקרה חשבונאית</small></p>
+    </div>
+  </div>
+</section>
+
+<section class="film sec navy-bg">
+  <div class="fx bg-fx"></div>
+  <div class="wrap film-grid">
+    <div>
+      <p class="triad" aria-label="שליטה. שקיפות מלאה. שקט נפשי."><span>שליטה.</span><span>שקיפות מלאה.</span><span>שקט נפשי.</span></p>
+      <p data-reveal>לישון טוב בלילה, בלי לדאוג ממה שלא רואים. כי לפעמים מה שלא בודקים בזמן עולה הרבה יותר מכסף.</p>
+    </div>
+    <button class="film-frame" data-video="#v-film" aria-label="ניגון: סרט התדמית">
+      <video id="v-film" class="inview" src="assets/video/brand-film.mp4" poster="assets/video/brand-film.webp" muted loop playsinline preload="none"></video>
+      <span class="play"><svg class="ico"><use href="#i-play"/></svg></span>
+    </button>
+  </div>
+</section>
+
+<section class="who-sec sec paper-bg">
+  <div class="fx"></div>
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="kicker">למי זה מתאים</span>
+      <h2 data-split>לכל מי שהכסף שלו <span class="hl">צריך שומר.</span></h2>
+    </div>
+    <div class="who-grid">
+      <div class="who" data-card><span class="w-ico"><svg class="ico"><use href="#i-chart"/></svg></span><h3>עסקים וחברות</h3><p>עצמאים וחברות שרוצים לדעת מה באמת קורה בספרים, לפני הדוח השנתי.</p></div>
+      <div class="who" data-card><span class="w-ico"><svg class="ico"><use href="#i-building"/></svg></span><h3>חברות נדל״ן</h3><p>פרויקטים, ספקים ותשלומים רבים. בדיוק המקום שבו כסף נופל בין הכיסאות.</p></div>
+      <div class="who" data-card><span class="w-ico"><svg class="ico"><use href="#i-home"/></svg></span><h3>משפחות</h3><p>בנקים, משכנתאות, ביטוחים והשקעות. ביטחון שהכסף שלכם מנוהל נכון ובשקיפות.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="learn sec" id="learn" style="background:var(--sand)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">מרכז למידה</span>
+      <h2 data-split>לדעת יותר, <span class="hl">לשלם פחות.</span></h2>
+    </div>
+    <div class="learn-grid">
+      <a class="post" href="https://www.es-business.co.il/post/הדבר-שאף-אחד-לא-מספר-לך-על-ניהול-עסק-מצליח" target="_blank" rel="noopener" data-card><small>חדש בבלוג</small><b>הדבר שאף אחד לא מספר לך על ניהול עסק מצליח</b><span>לקריאה ←</span></a>
+      <a class="post" href="https://www.es-business.co.il/post/מהו-הדוח-הכספי-למס-הכנסה-והשלכותיו" target="_blank" rel="noopener" data-card><small>מדריך</small><b>מהו הדוח הכספי למס הכנסה, והשלכותיו</b><span>לקריאה ←</span></a>
+      <a class="post" href="https://www.es-business.co.il/post/המשמעות-של-הכנסה-שלא-נרשמה-בספרים--אי-רישום-הכנסה" target="_blank" rel="noopener" data-card><small>מדריך</small><b>המשמעות של הכנסה שלא נרשמה בספרים</b><span>לקריאה ←</span></a>
+      <a class="post calc" href="https://www.es-business.co.il/blank-4" target="_blank" rel="noopener" data-card><small><svg class="ico" style="width:16px;height:16px;vertical-align:-3px"><use href="#i-calc"/></svg> מחשבונים</small><b>כמה עולה חשבונית אחת שלא נרשמה? בדקו בעצמכם</b><span>למחשבונים ←</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="faq sec paper-bg" id="faq">
+  <div class="fx"></div>
+  <div class="wrap faq-grid">
+    <div>
+      <span class="kicker">שאלות שעולות</span>
+      <h2 data-split>לפני שמתחילים, <span class="hl">כדאי לדעת.</span></h2>
+    </div>
+    <div class="qa">
+      <details open data-reveal><summary>זו ביקורת של רואה חשבון?<i></i></summary><p>לא. הבקרה לא מחליפה את רואה החשבון שלך, אלא משלימה אותו. אין לראות בבקרה ביקורת של רואה חשבון מבקר.</p></details>
+      <details data-reveal><summary>למי זה מתאים?<i></i></summary><p>לעסקים, לחברות נדל״ן ולמשפחות שרוצים ביטחון, שקיפות ושקט נפשי.</p></details>
+      <details data-reveal><summary>מה מקבלים בסוף?<i></i></summary><p>דוח ממצאים והמלצות עם סכומים מדויקים: מה נמצא, מה לתקן ואיך חוסכים. ובנוסף, שיחת סיכום אישית.</p></details>
+      <details data-reveal><summary>מה עם סודיות?<i></i></summary><p>כל המידע מטופל בסודיות מלאה ואינו מועבר לצד שלישי, למעט ככל שנדרש על פי דין.</p></details>
+      <details data-reveal><summary>ומה אם לא נמצא כלום?<i></i></summary><p>זה קורה לעתים רחוקות מאוד. וגם אז יוצאים עם תמונה ברורה שלא הייתה לכם קודם.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="contact sec" id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <span class="kicker">צור קשר</span>
+      <h2 data-split>הגנה כפולה לעסק ולבית שלך <span class="hl">מתחילה בשיחה אחת.</span></h2>
+      <p class="lead" data-reveal>ספרו לי מה מטריד אתכם, ונבדוק יחד מאיפה כדאי להתחיל.</p>
+      <div class="channels" data-reveal>
+        <a href="https://wa.me/972522457117?text=%D7%94%D7%99%D7%99%20%D7%90%D7%A1%D7%AA%D7%A8%2C%20%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%A1%D7%93%D7%A8%20%D7%95%D7%91%D7%A7%D7%A8%D7%94%20%D7%91%D7%A2%D7%A1%D7%A7%20%D7%A9%D7%9C%D7%99" target="_blank" rel="noopener"><span class="c-ico wa"><svg class="ico"><use href="#i-wa"/></svg></span><span dir="ltr">052-2457117</span></a>
+        <a href="mailto:es.service.business@gmail.com"><span class="c-ico"><svg class="ico"><use href="#i-mail"/></svg></span>es.service.business@gmail.com</a>
+        <span><span class="c-ico"><svg class="ico"><use href="#i-pin"/></svg></span>רחוב מזל אליעזר 4, ראשון לציון</span>
+      </div>
+    </div>
+    <div class="form-card" data-reveal>
+      <form class="lead-form" method="post" action="https://formsubmit.co/es.service.business@gmail.com">
+        <input type="hidden" name="_subject" value="פנייה חדשה מהאתר: בדיקת חוסן">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+        <h3>לבדיקת חוסן</h3>
+        <p>משאירים פרטים, ואסתר חוזרת אליכם.</p>
+        <label class="field"><span>שם מלא</span><input name="שם" autocomplete="name" required></label>
+        <label class="field"><span>טלפון</span><input name="טלפון" type="tel" autocomplete="tel" inputmode="tel" required></label>
+        <label class="field"><span>על מה מדובר?</span><select name="נושא"><option>עסק או חברה</option><option>חברת נדל״ן</option><option>הון משפחתי</option><option>בדיקת ספרים לפני סוף השנה</option></select></label>
+        <button class="btn btn-gold btn-xl" type="submit">לתיאום בדיקת חוסן <span class="arrow">←</span></button>
+        <span class="secure"><svg class="ico"><use href="#i-lock"/></svg>דיסקרטיות מלאה. לא מעבירים לצד שלישי. <a href="https://www.es-business.co.il/הגנת-הפרטיות" target="_blank" rel="noopener" style="text-decoration:underline">מדיניות הפרטיות</a></span>
+      </form>
+      <p class="form-error" role="alert" hidden>משהו לא עבר. אפשר לכתוב לאסתר ישר <a href="https://wa.me/972522457117?text=%D7%94%D7%99%D7%99%20%D7%90%D7%A1%D7%AA%D7%A8%2C%20%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%A1%D7%93%D7%A8%20%D7%95%D7%91%D7%A7%D7%A8%D7%94%20%D7%91%D7%A2%D7%A1%D7%A7%20%D7%A9%D7%9C%D7%99" target="_blank" rel="noopener" style="text-decoration:underline">בוואטסאפ</a>.</p>
+      <div class="form-thanks" tabindex="-1"><svg class="ico"><use href="#i-check"/></svg><h3>תודה, קיבלנו.</h3><p>אסתר תחזור אליכם בהקדם.</p></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-in">
+      <img src="assets/img/logo-light.webp" alt="E.S המרכז לניהול ובקרה חשבונאית">
+      <nav aria-label="קישורים">
+        <a href="#services">השירותים</a><a href="#about">אודות</a><a href="https://www.es-business.co.il/blog" target="_blank" rel="noopener">מרכז למידה</a><a href="https://www.es-business.co.il/blank-4" target="_blank" rel="noopener">מחשבונים</a><a href="#contact">צור קשר</a><a href="https://www.es-business.co.il/general-4" target="_blank" rel="noopener">נגישות</a><a href="https://www.es-business.co.il/הגנת-הפרטיות" target="_blank" rel="noopener">הגנת הפרטיות</a>
+      </nav>
+      <span>שומרים על העתיד שלך: ביטחון אישי, עסקי ומשפחתי</span>
+    </div>
+    <p class="disclaimer">הבקרה לא מחליפה את רואה החשבון שלך אלא משלימה אותו. אין לראות בבקרה ביקורת של רואה חשבון מבקר. © E.S המרכז לניהול ובקרה חשבונאית</p>
+  </div>
+</footer>
+
+<div class="mbar" id="mbar">
+  <a class="sq wa" href="https://wa.me/972522457117?text=%D7%94%D7%99%D7%99%20%D7%90%D7%A1%D7%AA%D7%A8%2C%20%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%A1%D7%93%D7%A8%20%D7%95%D7%91%D7%A7%D7%A8%D7%94%20%D7%91%D7%A2%D7%A1%D7%A7%20%D7%A9%D7%9C%D7%99" target="_blank" rel="noopener" aria-label="וואטסאפ"><svg class="ico"><use href="#i-wa"/></svg></a>
+  <a class="btn btn-gold" href="#contact">לבדיקת חוסן</a>
+  <a class="sq ph" href="tel:0522457117" aria-label="חיוג"><svg class="ico"><use href="#i-call"/></svg></a>
+</div>
+
+<dialog class="lightbox" id="lightbox" aria-label="נגן וידאו">
+  <button class="lb-close" aria-label="סגירה">×</button>
+  <video controls playsinline></video>
+</dialog>
+
+<script>
+// Header state + scroll progress
+const hdr = document.getElementById('hdr');
+const onScroll = () => {
+  hdr.classList.toggle('is-solid', window.scrollY > 40);
+  const el = document.documentElement;
+  hdr.style.setProperty('--p', (el.scrollTop / Math.max(1, el.scrollHeight - el.clientHeight)).toFixed(4));
+};
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+
+// Services tabs
+(function tabs() {
+  const tabs = [...document.querySelectorAll('.svc-tab')], panels = [...document.querySelectorAll('.svc-panel')];
+  const select = i => {
+    tabs.forEach((t, j) => t.setAttribute('aria-selected', i === j));
+    panels.forEach((p, j) => { p.hidden = i !== j; });
+    if (window.gsap) gsap.fromTo(panels[i].children, { y: 18, opacity: 0 }, { y: 0, opacity: 1, duration: .55, stagger: .05, ease: 'power3.out' });
+  };
+  tabs.forEach((t, j) => t.setAttribute('aria-selected', j === 0));
+  panels.forEach((p, j) => { p.hidden = j !== 0; });
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => select(i));
+    t.addEventListener('keydown', e => {
+      const d = e.key === 'ArrowLeft' ? 1 : e.key === 'ArrowRight' ? -1 : 0;
+      if (d) { const n = (i + d + tabs.length) % tabs.length; tabs[n].focus(); select(n); }
+    });
+  });
+})();
+
+// Mobile bar: hidden over the hero, the ledger scene and the contact section
+(function mobileBar() {
+  const bar = document.getElementById('mbar');
+  let heroIn = true, contactIn = false, scanIn = false;
+  const sync = () => { const hide = heroIn || contactIn || scanIn; bar.classList.toggle('hide', hide); bar.inert = hide; };
+  new IntersectionObserver(([e]) => { heroIn = e.intersectionRatio >= .25; sync(); }, { threshold: [0, .25] }).observe(document.querySelector('.hero'));
+  new IntersectionObserver(([e]) => { scanIn = e.isIntersecting; sync(); }, { rootMargin: '-40% 0px -40% 0px' }).observe(document.querySelector('.scan'));
+  new IntersectionObserver(([e]) => { contactIn = e.intersectionRatio >= .2; sync(); }, { threshold: [0, .2] }).observe(document.getElementById('contact'));
+})();
+
+// Forms (sketch only: show the success state)
+document.querySelectorAll('.lead-form').forEach(f => f.addEventListener('submit', async e => {
+  e.preventDefault();
+  const card = f.closest('.form-card'), btn = f.querySelector('[type=submit]'), err = card.querySelector('.form-error');
+  btn.disabled = true; err.hidden = true;
+  try {
+    const res = await fetch('https://formsubmit.co/ajax/es.service.business@gmail.com', { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(f) });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok || String(data.success) !== 'true') throw new Error(data.message || res.status);
+    card.classList.add('sent');
+    card.querySelector('.form-thanks').focus();
+  } catch (_) {
+    err.hidden = false;
+  } finally {
+    btn.disabled = false;
+  }
+}));
+
+// Inline muted videos play only while visible and pause while the lightbox is open
+const inlineVideos = (function () {
+  const visible = new Set();
+  let held = false;
+  const io = new IntersectionObserver(entries => entries.forEach(({ target, isIntersecting, intersectionRatio }) => {
+    if (isIntersecting && intersectionRatio >= .25) visible.add(target); else visible.delete(target);
+    if (visible.has(target) && !held) target.play().catch(() => {}); else target.pause();
+  }), { threshold: [0, .25] });
+  document.querySelectorAll('video.inview').forEach(v => io.observe(v));
+  const kick = () => { if (!held) visible.forEach(v => { if (v.paused) v.play().catch(() => {}); }); };
+  ['touchend', 'click'].forEach(t => document.addEventListener(t, kick, { passive: true }));
+  return {
+    hold() { held = true; document.querySelectorAll('video.inview').forEach(v => v.pause()); },
+    release() { held = false; visible.forEach(v => v.play().catch(() => {})); },
+  };
+})();
+
+// Pause looping CSS backgrounds while off-screen
+(function pauseOffscreenFx() {
+  const io = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('fx-off', !e.isIntersecting)));
+  document.querySelectorAll('.fx').forEach(el => io.observe(el));
+})();
+
+// Lightbox with sound
+(function lightbox() {
+  const lb = document.getElementById('lightbox'), v = lb.querySelector('video');
+  document.querySelectorAll('[data-video]').forEach(trigger => trigger.addEventListener('click', e => {
+    e.preventDefault();
+    const source = document.querySelector(trigger.dataset.video);
+    if (typeof lb.showModal !== 'function') { source.hidden = false; source.muted = false; source.controls = true; source.play().catch(() => {}); return; }
+    inlineVideos.hold();
+    v.poster = source.getAttribute('poster') || '';
+    v.src = source.currentSrc || source.getAttribute('src');
+    lb.showModal();
+    v.play().catch(() => {});
+  }));
+  lb.querySelector('.lb-close').addEventListener('click', () => lb.close());
+  lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+  lb.addEventListener('close', () => { v.pause(); v.removeAttribute('src'); v.load(); inlineVideos.release(); });
+})();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+(function animate() {
+  const root = document.documentElement;
+  const done = () => root.classList.remove('anim-pending');
+  if (!window.gsap || !window.ScrollTrigger) return done();
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return done();
+  gsap.registerPlugin(ScrollTrigger);
+  root.classList.add('gsap');
+  const wideMQ = window.matchMedia('(min-width: 860.02px)');
+  const desktop = () => wideMQ.matches;
+
+  // Split headings into words
+  const splitWords = el => {
+    const walk = node => [...node.childNodes].forEach(n => {
+      if (n.nodeType === 3) {
+        const frag = document.createDocumentFragment();
+        n.textContent.split(/(\s+)/).forEach(part => {
+          if (!part) return;
+          if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(part)); return; }
+          const w = document.createElement('span'); w.className = 'w';
+          const i = document.createElement('span'); i.className = 'wi'; i.textContent = part;
+          w.appendChild(i); frag.appendChild(w);
+        });
+        n.replaceWith(frag);
+      } else if (n.nodeType === 1 && n.tagName !== 'BR') walk(n);
+    });
+    walk(el);
+  };
+  document.querySelectorAll('[data-split]').forEach(splitWords);
+
+  // Hero intro
+  gsap.from('[data-split="hero"] .wi', { yPercent: 115, duration: 1.1, stagger: .07, ease: 'power4.out', delay: .15 });
+  gsap.from('[data-hero]', { y: 34, opacity: 0, duration: .9, stagger: .1, ease: 'power3.out', delay: .45 });
+  gsap.from('.frame-in', { clipPath: 'inset(100% 0 0 0 round 24px)', duration: 1.4, ease: 'expo.inOut', delay: .2 });
+  gsap.from('.finding', { x: -60, opacity: 0, rotation: -6, duration: 1, ease: 'back.out(1.8)', delay: 1.1 });
+  gsap.from('.statcard', { x: 60, opacity: 0, rotation: 6, duration: 1, ease: 'back.out(1.8)', delay: 1.35 });
+  gsap.from('.hero .obj', { scale: 0, rotation: () => gsap.utils.random(-120, 120), opacity: 0, duration: 1.2, stagger: .12, ease: 'back.out(1.7)', delay: .9 });
+  gsap.utils.toArray('.hero .obj img').forEach((img, i) => gsap.to(img, { y: gsap.utils.random(-16, -8), rotation: gsap.utils.random(-14, 14), duration: gsap.utils.random(2.6, 3.8), ease: 'sine.inOut', yoyo: true, repeat: -1, delay: i * .25 }));
+  gsap.to('.finding', { y: -10, duration: 3, ease: 'sine.inOut', yoyo: true, repeat: -1, delay: 2.2 });
+  gsap.to('.statcard', { y: 10, duration: 3.4, ease: 'sine.inOut', yoyo: true, repeat: -1, delay: 2.4 });
+  const heroOut = gsap.timeline({ scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: 1 } });
+  heroOut.to('.hero-text', { yPercent: -10, opacity: .25, ease: 'none' }, 0).to('.frame-in', { yPercent: 8, ease: 'none' }, 0);
+  gsap.utils.toArray('.hero .obj').forEach((o, i) => heroOut.to(o, { y: () => desktop() ? -160 - i * 50 : 0, x: () => desktop() ? (i % 2 ? -1 : 1) * (30 + i * 16) : 0, rotation: (i % 2 ? -1 : 1) * 60, ease: 'none' }, 0));
+
+  // Ledger scanner: a lens travels down the ledger and flags what does not add up (sticky scene, scrubbed)
+  (function scanner() {
+    const sec = document.querySelector('.scan'), pin = sec.querySelector('.scan-pin');
+    const ledger = document.getElementById('ledger'), wrapEl = ledger.parentElement;
+    const lens = wrapEl.querySelector('.lens'), clone = lens.querySelector('.lens-clone');
+    clone.innerHTML = ledger.outerHTML.replace('id="ledger"', '');
+    const cl = clone.firstElementChild;
+    const rows = [...ledger.querySelectorAll('.lrow:not(.head)')], crow = [...cl.querySelectorAll('.lrow:not(.head)')];
+    const flagged = rows.filter(r => r.dataset.flag), count = sec.querySelector('[data-found]'), chips = sec.querySelectorAll('[data-fl]');
+    const S = 1.65;
+    const layout = () => {
+      sec.style.height = desktop() ? '330vh' : '300vh';
+      Object.assign(pin.style, { position: 'sticky', top: '0', height: '100svh', display: 'flex', alignItems: 'center' });
+      sec.querySelector('.scan-grid').style.padding = desktop() ? '40px 0' : '74px 0 16px';
+      sec.querySelector('.scan-grid').style.width = 'min(1240px, 100% - 40px)';
+      cl.style.width = ledger.offsetWidth + 'px';
+    };
+    layout();
+    wideMQ.addEventListener('change', () => { layout(); ScrollTrigger.refresh(); });
+    const state = { p: 0 };
+    const render = () => {
+      const L = lens.offsetWidth, W = ledger.offsetWidth;
+      const first = rows[0], last = rows[rows.length - 1];
+      const y0 = first.offsetTop + first.offsetHeight / 2, y1 = last.offsetTop + last.offsetHeight / 2;
+      const cy = y0 + (y1 - y0) * state.p;
+      const cx = W * (.5 + .22 * Math.sin(state.p * Math.PI * 2.6));
+      lens.style.left = (cx - L / 2) + 'px';
+      lens.style.top = (cy - L / 2) + 'px';
+      clone.style.transform = `translate(${L / 2 - S * cx}px, ${L / 2 - S * cy}px) scale(${S})`;
+      let n = 0;
+      rows.forEach((r, i) => {
+        if (!r.dataset.flag) return;
+        const hit = cy >= r.offsetTop + r.offsetHeight * .3;
+        r.classList.toggle('hit', hit); crow[i].classList.toggle('hit', hit);
+        chips[+r.dataset.flag].classList.toggle('on', hit);
+        if (hit) n++;
+      });
+      count.textContent = n;
+    };
+    gsap.to(state, { p: 1, ease: 'none', onUpdate: render, scrollTrigger: { trigger: sec, start: 'top top', end: 'bottom bottom', scrub: .6, invalidateOnRefresh: true, onRefresh: render } });
+    render();
+  })();
+
+  // Headings: words rise in
+  document.querySelectorAll('[data-split]:not([data-split="hero"])').forEach(el => {
+    gsap.from(el.querySelectorAll('.wi'), { yPercent: 115, duration: 1, stagger: .06, ease: 'power4.out', scrollTrigger: { trigger: el, start: 'top 86%' } });
+  });
+
+  // Gold underlines draw in
+  ScrollTrigger.batch('.hl', { start: 'top 85%', once: true, onEnter: els => els.forEach((el, i) => setTimeout(() => el.classList.add('on'), 600 + i * 120)) });
+
+  ScrollTrigger.batch('[data-reveal]', { start: 'top 88%', once: true, onEnter: els => gsap.fromTo(els, { y: 34, opacity: 0 }, { y: 0, opacity: 1, duration: .9, stagger: .1, ease: 'power3.out', clearProps: 'transform' }) });
+  gsap.set('[data-reveal]', { opacity: 0 });
+  ScrollTrigger.batch('[data-card]', { start: 'top 90%', once: true, onEnter: els => gsap.fromTo(els, { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: .9, stagger: .1, ease: 'power3.out', clearProps: 'transform' }) });
+  gsap.set('[data-card]', { opacity: 0 });
+
+  // Count-ups
+  document.querySelectorAll('[data-count]').forEach(el => {
+    const to = +el.dataset.count, fmt = el.hasAttribute('data-fmt'), plain = el.hasAttribute('data-plain'), n = { v: plain ? to - 9 : 0 };
+    const show = v => { el.textContent = fmt ? Math.round(v).toLocaleString('en-US') : Math.round(v); };
+    show(n.v);
+    gsap.to(n, { v: to, duration: plain ? 1.2 : 2, ease: 'power2.out', scrollTrigger: { trigger: el, start: 'top 88%' }, onUpdate: () => show(n.v) });
+  });
+
+  // Compare: the two cards meet at the plus
+  gsap.from('.plus', { scale: 0, rotation: -180, duration: 1, ease: 'back.out(2)', scrollTrigger: { trigger: '.compare .cards', start: 'top 75%' } });
+
+  // Year end: the coin stack rises, the ticket tilts in
+  gsap.fromTo('.coins-obj', { y: 140, rotation: -12 }, { y: -20, rotation: 6, ease: 'none', scrollTrigger: { trigger: '.yearend', start: 'top bottom', end: 'bottom top', scrub: 1 } });
+  gsap.from('.ticket', { rotation: -6, duration: 1.2, ease: 'elastic.out(1, .6)', scrollTrigger: { trigger: '.ticket', start: 'top 85%' } });
+
+  // Cases: receipts drift through the section
+  gsap.fromTo('.receipt-a', { y: -80, rotation: -24 }, { y: 220, rotation: 8, ease: 'none', scrollTrigger: { trigger: '.cases', start: 'top bottom', end: 'bottom top', scrub: 1 } });
+  gsap.fromTo('.receipt-b', { y: 120, rotation: 20 }, { y: -160, rotation: -6, ease: 'none', scrollTrigger: { trigger: '.cases', start: 'top bottom', end: 'bottom top', scrub: 1 } });
+
+  // Process: the rail fills and a coin rolls down it
+  const steps = document.querySelector('.steps');
+  gsap.to('.rail i', { scaleY: 1, ease: 'none', scrollTrigger: { trigger: steps, start: 'top 65%', end: 'bottom 65%', scrub: true } });
+  gsap.fromTo('.roll', { y: 0, rotation: 0 }, { y: () => steps.offsetHeight - 40, rotation: 720, ease: 'none', scrollTrigger: { trigger: steps, start: 'top 65%', end: 'bottom 65%', scrub: 1, invalidateOnRefresh: true } });
+
+  // About: the magnifier drifts over the portrait
+  gsap.fromTo('.mag-about', { y: 60, rotation: 40 }, { y: -50, rotation: 10, ease: 'none', scrollTrigger: { trigger: '.about', start: 'top bottom', end: 'bottom top', scrub: 1 } });
+
+  // Film band: the three words land one by one
+  gsap.from('.triad span', { xPercent: 20, opacity: 0, duration: 1, stagger: .25, ease: 'power3.out', scrollTrigger: { trigger: '.triad', start: 'top 80%' } });
+  gsap.from('.film-frame', { scale: .9, opacity: 0, duration: 1.2, ease: 'power3.out', scrollTrigger: { trigger: '.film-frame', start: 'top 85%' } });
+
+  done();
+  window.addEventListener('load', () => ScrollTrigger.refresh());
+})();
+</script>
+</body>
+</html>
