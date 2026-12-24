@@ -186,3 +186,10 @@ a.card:hover{translate:0 -4px}
   .form-card{padding:24px 20px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.svc .card{display:grid;grid-template-rows:auto 1fr;position:relative}
+.svc .badge{position:absolute;top:14px;right:14px}
+.svc.grid{grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}
+.svc .btn{margin-top:4px}
+@media (min-width:701px){.svc.grid{grid-template-columns:1fr 1fr}.svc .card{grid-row:span 7;grid-template-rows:subgrid;row-gap:0}.svc .card .in{display:grid;grid-row:span 6;grid-template-rows:subgrid;row-gap:10px}.svc .checks{align-content:start}}
+@media (min-width:1000px){.svc.n3{grid-template-columns:repeat(3,1fr)}.svc.n4{grid-template-columns:repeat(4,1fr);gap:16px}.svc.n4 .in{padding-inline:18px}.svc.n4 .price{font-size:18px}}
