@@ -193,3 +193,14 @@ a.card:hover{translate:0 -4px}
 .svc .btn{margin-top:4px}
 @media (min-width:701px){.svc.grid{grid-template-columns:1fr 1fr}.svc .card{grid-row:span 7;grid-template-rows:subgrid;row-gap:0}.svc .card .in{display:grid;grid-row:span 6;grid-template-rows:subgrid;row-gap:10px}.svc .checks{align-content:start}}
 @media (min-width:1000px){.svc.n3{grid-template-columns:repeat(3,1fr)}.svc.n4{grid-template-columns:repeat(4,1fr);gap:16px}.svc.n4 .in{padding-inline:18px}.svc.n4 .price{font-size:18px}}
+.social{gap:8px}
+.social a{width:38px;height:38px;border-radius:10px}
+.social svg{width:19px;height:19px}
+.series .syl li{grid-template-columns:46px 1fr}
+.reachable .fit-row{grid-template-columns:1.05fr .8fr 1.1fr auto}
+.reach{display:flex;gap:8px}
+.fit-row .reach a{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;color:var(--teal-d);box-shadow:inset 0 0 0 1px rgba(14,124,107,.4)}
+.reach a:hover{background:var(--sand)}
+.reach svg{width:20px;height:20px}
+@media (max-width:700px){.reachable .fit-row{grid-template-columns:1fr auto}.reachable .fit-row > :not(.reach){grid-column:1}.reachable .reach{grid-column:2;grid-row:1 / span 3}.series .syl li{grid-template-columns:42px 1fr}}
+@media (min-width:701px){.talks .talk{display:grid;grid-row:span 2;grid-template-rows:subgrid;row-gap:0}}
