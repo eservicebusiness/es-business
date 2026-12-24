@@ -204,3 +204,7 @@ a.card:hover{translate:0 -4px}
 .reach svg{width:20px;height:20px}
 @media (max-width:700px){.reachable .fit-row{grid-template-columns:1fr auto}.reachable .fit-row > :not(.reach){grid-column:1}.reachable .reach{grid-column:2;grid-row:1 / span 3}.series .syl li{grid-template-columns:42px 1fr}}
 @media (min-width:701px){.talks .talk{display:grid;grid-row:span 2;grid-template-rows:subgrid;row-gap:0}}
+.lightbox iframe{width:min(420px,94vw);height:min(820px,86vh);border:0;border-radius:18px;background:#fff}
+@media (min-width:701px){.talks{grid-template-columns:1fr 1fr}.talks .ig{grid-row:span 2}.talks .ig .clip-v{flex:1;aspect-ratio:auto;min-height:220px}.talks .ig img{position:absolute;inset:0}.clips:has(> :nth-child(2n):last-of-type){grid-template-columns:1fr 1fr}}
+@media (min-width:1000px){.clips:has(> :nth-child(4n):last-of-type){grid-template-columns:repeat(4,1fr)}.clips:has(> :nth-child(4n):last-of-type) .clip-t b{font-size:18px}}
+.talks > .course.talk{margin-top:0}
