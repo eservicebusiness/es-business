@@ -237,3 +237,5 @@ a.card:hover{translate:0 -4px}
 .rev blockquote{margin:0;font-size:17.5px;line-height:1.65}
 .rev figcaption{font-weight:700;font-size:16px;line-height:1.45;color:var(--gold-d);border-right:1px solid var(--line);padding-right:20px}
 @media (max-width:700px){.rev figure{grid-template-columns:36px 1fr;gap:8px 14px;align-items:start}.rev figure::before{width:36px;height:36px;font-size:28px;line-height:51px}.rev figcaption{grid-column:2;border:0;padding:0}}
+.prose .dream{margin-top:48px;text-align:center;font-family:var(--head);font-weight:700;font-size:clamp(28px,3.6vw,44px);line-height:1.3}
+.dream span{display:block;font-size:.68em;color:var(--gold-d)}
