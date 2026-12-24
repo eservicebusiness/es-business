@@ -216,3 +216,4 @@ a.card:hover{translate:0 -4px}
 .people img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px}
 @media (min-width:701px){.feature{display:grid;grid-template-columns:1.25fr 1fr;align-items:center}.feature .clip-v{height:100%;min-height:320px}.feature .clip-t{padding:28px 34px}.feature .clip-t .badge{font-size:20px;padding:7px 20px}.feature .clip-t .badge + b{font-size:34px;line-height:1.25}.feature .clip-p{font-size:18px}}
 @media (min-width:1000px){.people{grid-template-columns:repeat(6,1fr)}}
+.out .clip-v::after{background:rgba(246,241,231,.94) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2314233B' stroke-width='1.8'%3E%3Crect x='3' y='3' width='18' height='18' rx='5'/%3E%3Ccircle cx='12' cy='12' r='4.2'/%3E%3Ccircle cx='17.2' cy='6.8' r='.8' fill='%2314233B'/%3E%3C/svg%3E") center/26px no-repeat}
