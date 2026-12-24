@@ -103,15 +103,23 @@ a.card:hover{translate:0 -4px}
 .footer-in{display:flex;justify-content:space-between;align-items:flex-start;gap:26px;flex-wrap:wrap}
 .footer img{height:46px;width:auto}
 .footer nav{display:flex;gap:8px 20px;flex-wrap:wrap}
+.social{display:flex;gap:10px}
+.social a{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;box-shadow:inset 0 0 0 1px rgba(201,163,106,.45);color:var(--gold-2);transition:background .2s}
+.social a:hover{background:rgba(201,163,106,.16)}
+.social svg{width:22px;height:22px}
 .footer a:hover{color:var(--gold-2)}
 .disclaimer{margin-top:22px;font-size:13px;color:rgba(246,241,231,.62);max-width:860px}
 
 .sec-t.first{margin-top:0}
 .intro{color:var(--muted);max-width:720px;margin-bottom:24px}
 .sec-t:has(+ .intro){margin-bottom:8px}
-.crowd{border-radius:20px;padding:24px;background:var(--navy);color:var(--ivory)}
-.crowd h3{font-size:22px;color:var(--gold-2);margin-bottom:8px}
-.crowd p{font-size:16.5px;color:rgba(246,241,231,.85);line-height:1.6}
+.fit{border-radius:22px;background:var(--paper);box-shadow:inset 0 0 0 1px var(--line);padding:6px clamp(18px,3vw,34px)}
+.fit-row{display:grid;grid-template-columns:.8fr 1.2fr 1.1fr;gap:10px 26px;align-items:center;padding:20px 0}
+.fit-row + .fit-row{border-top:1px solid var(--line)}
+.fit-row h3{font-size:22px}
+.fit-row p{font-size:17px;font-weight:500;line-height:1.45}
+.fit-row small{display:block;font-size:14px;font-weight:400;color:var(--muted)}
+.fit-row a{color:var(--teal-d);font-weight:700;text-decoration:underline;text-underline-offset:4px}
 .course{border-radius:26px;overflow:hidden;background:var(--paper);box-shadow:inset 0 0 0 1px var(--line);margin-top:26px;scroll-margin-top:calc(var(--hdr) + 16px)}
 #courses{scroll-margin-top:calc(var(--hdr) + 16px)}
 .course-top{background:var(--navy);color:var(--ivory);padding:clamp(24px,3.4vw,40px);display:flex;flex-direction:column;gap:12px}
@@ -137,7 +145,7 @@ a.card:hover{translate:0 -4px}
 .case .how b{color:var(--teal-d)}
 
 @media (max-width:1140px){.nav{display:none}}
-@media (max-width:700px){.syl li{grid-template-columns:42px 1fr}.syl span{grid-column:2}.course-end .btn{width:100%}}
+@media (max-width:700px){.fit-row{grid-template-columns:1fr}.syl li{grid-template-columns:42px 1fr}.syl span{grid-column:2}.course-end .btn{width:100%}}
 @media (max-width:860px){
   :root{--hdr:64px}
   body{font-size:17px}

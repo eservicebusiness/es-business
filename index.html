@@ -46,7 +46,6 @@ h2{font-size:clamp(34px,4.6vw,62px)}
 .dark{color:var(--ivory)}
 .dark .sec-head p{color:rgba(246,241,231,.72)}
 .kicker{display:inline-flex;align-items:center;gap:12px;font-weight:700;font-size:14px;letter-spacing:.04em;color:#6F5424;margin-bottom:18px}
-.kicker::before{content:"";width:34px;height:1.5px;background:currentColor}
 .dark .kicker{color:var(--gold)}
 .gold{color:var(--gold)}
 .dark .gold{color:var(--gold-2)}
@@ -126,10 +125,9 @@ h2{font-size:clamp(34px,4.6vw,62px)}
 .cta-row{display:flex;gap:14px;flex-wrap:wrap}
 .trust{list-style:none;display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:26px;font-size:15px;color:rgba(246,241,231,.8)}
 .trust li{display:flex;align-items:center;gap:8px}
-.aud{display:flex;align-items:center;flex-wrap:wrap;gap:4px 14px;margin-top:20px;font-size:16px;color:rgba(246,241,231,.8)}
+.aud{display:flex;flex-direction:column;gap:2px;margin-top:20px;font-size:16px;color:rgba(246,241,231,.8)}
 .aud b{font-family:'IBM Plex Sans Hebrew','Heebo',sans-serif;font-size:19px;color:var(--gold-2)}
-.aud b::after{content:"";display:inline-block;width:34px;height:1px;background:var(--gold);vertical-align:middle;margin-right:14px}
-.promise{margin-top:20px;font-family:'IBM Plex Sans Hebrew','Heebo',sans-serif;font-size:21px;font-weight:700;color:var(--gold-2)}
+.promise{margin-top:16px;font-family:'IBM Plex Sans Hebrew','Heebo',sans-serif;font-size:21px;font-weight:700;color:var(--gold-2)}
 .promise span{display:inline-block;margin-left:8px}
 .secret{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:15px;color:rgba(246,241,231,.8)}
 .secret .ico{color:var(--teal-l);width:20px;height:20px}
@@ -227,6 +225,12 @@ html:not(.gsap) .lrow[data-flag] .flag{opacity:1;scale:1}
 .cmp-future h3 small{background:var(--gold);color:var(--navy-0)}
 .cmp-future li .ico{color:var(--gold-2)}
 .plus{align-self:center;width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--gold-2),var(--gold));color:var(--navy-0);font-family:'IBM Plex Sans Hebrew','Heebo',sans-serif;font-size:36px;font-weight:900;box-shadow:0 14px 30px -10px rgba(201,163,106,.9)}
+.shield{margin-top:26px;border-radius:24px;padding:32px;background:var(--navy);color:var(--ivory)}
+.shield h3{font-size:clamp(23px,2.2vw,30px);color:var(--gold-2)}
+.shield p{margin-top:8px;font-size:17.5px;color:rgba(246,241,231,.85);max-width:820px}
+.shield ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:10px 24px;margin-top:20px}
+.shield li{display:flex;gap:10px;align-items:center;font-size:16.5px;font-weight:500}
+.shield .ico{color:var(--teal-l);width:20px;height:20px}
 .compare-note{text-align:center;margin-top:34px;font-size:clamp(19px,1.8vw,24px);font-family:'IBM Plex Sans Hebrew','Heebo',sans-serif;font-weight:700}
 
 /* Services */
@@ -264,6 +268,7 @@ html:not(.gsap) .lrow[data-flag] .flag{opacity:1;scale:1}
 .ticket small{color:var(--gold-2);font-weight:700;font-size:13px;letter-spacing:.06em}
 .ticket .price{display:block;font-family:'IBM Plex Sans Hebrew','Heebo',sans-serif;font-size:56px;font-weight:900;line-height:1.05;margin:6px 0}
 .ticket .price span{font-size:20px;font-weight:500;color:rgba(246,241,231,.7);white-space:nowrap}
+.fee-note{font-size:15.5px;line-height:1.5;color:rgba(246,241,231,.9)}
 .ticket hr{border:0;border-top:1.5px dashed rgba(246,241,231,.25);margin:16px 0}
 .ticket li{list-style:none;display:flex;gap:10px;font-size:15px;margin-bottom:8px;color:rgba(246,241,231,.85)}
 .ticket li .ico{color:var(--gold-2);width:18px;height:18px;margin-top:3px}
@@ -303,7 +308,7 @@ html:not(.gsap) .lrow[data-flag] .flag{opacity:1;scale:1}
 .case-grid{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr .8fr;gap:22px;align-items:stretch}
 .case{position:relative;background:var(--paper);border-radius:24px;padding:30px 28px;box-shadow:0 24px 50px -32px rgba(8,16,30,.5);display:flex;flex-direction:column}
 .case .quote{font-family:'IBM Plex Sans Hebrew','Heebo',sans-serif;font-size:21px;font-weight:700}
-.case .big{display:block;font-family:'IBM Plex Sans Hebrew','Heebo',sans-serif;font-weight:900;font-size:clamp(42px,4vw,58px);color:var(--navy);line-height:1.05;margin:18px 0 4px}
+.case .big{display:block;font-family:'IBM Plex Sans Hebrew','Heebo',sans-serif;font-weight:900;font-size:clamp(38px,3.5vw,50px);color:var(--navy);line-height:1.05;margin:18px 0 4px}
 .case .big em{font-style:normal;color:var(--gold-d);font-size:.6em}
 .case .what{color:var(--muted);font-size:15.5px}
 .case p{margin-top:14px;font-size:16px}
@@ -342,7 +347,8 @@ html:not(.gsap) .lrow[data-flag] .flag{opacity:1;scale:1}
 .portrait{position:relative}
 .portrait .ph{border-radius:24px 24px 160px 24px;overflow:hidden;aspect-ratio:4/5;box-shadow:var(--shadow)}
 .portrait .ph img{width:100%;height:100%;object-fit:cover}
-.story-btn{position:absolute;bottom:-26px;left:-20px;display:flex;align-items:center;gap:14px;background:var(--navy);color:var(--ivory);border-radius:18px;padding:12px 18px 12px 12px;box-shadow:var(--shadow);text-align:right;max-width:290px}
+.stories{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.story-btn{display:flex;align-items:center;gap:14px;background:var(--navy);color:var(--ivory);border-radius:18px;padding:12px 18px 12px 12px;box-shadow:var(--shadow);text-align:right;max-width:none}
 .story-btn .thumb{position:relative;width:62px;height:84px;border-radius:12px;overflow:hidden;flex:none}
 .story-btn .thumb img{width:100%;height:100%;object-fit:cover}
 .story-btn .thumb .ico{position:absolute;inset:0;margin:auto;width:24px;height:24px;color:#fff;filter:drop-shadow(0 2px 4px rgba(0,0,0,.6))}
@@ -440,6 +446,10 @@ html:not(.gsap) .lrow[data-flag] .flag{opacity:1;scale:1}
 .footer-in{display:flex;align-items:flex-start;justify-content:space-between;gap:30px;flex-wrap:wrap}
 .footer img{height:46px;width:auto}
 .footer nav{display:flex;gap:20px;flex-wrap:wrap}
+.social{display:flex;gap:10px}
+.social a{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;box-shadow:inset 0 0 0 1px rgba(201,163,106,.45);color:var(--gold-2);transition:background .2s}
+.social a:hover{background:rgba(201,163,106,.16)}
+.social svg{width:22px;height:22px}
 .footer a:hover{color:var(--gold-2)}
 .disclaimer{margin-top:24px;font-size:12.5px;color:rgba(246,241,231,.65);max-width:860px}
 
@@ -484,13 +494,12 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
   .hero-visual{order:4;padding:34px 22px 6px}
   .hero .lead{order:5;margin:22px auto 0;font-size:17px}
   .hero .trust{order:6}
-  .hero .aud{order:3;justify-content:center;flex-direction:column;gap:2px;margin-top:16px}
-  .aud b::after{display:none}
-  .hero .promise{order:7;font-size:16.5px;margin-top:16px;white-space:nowrap}
+  .hero .aud{order:3;margin-top:16px}
+  .hero .promise{order:8;font-size:16.5px;margin-top:16px;white-space:nowrap}
   .promise span{margin:0 2px}
   .ledger-title small{display:none}
   .ledger-title b{font-size:18px}
-  .hero .secret{order:8;justify-content:center;font-size:14px}
+  .hero .secret{order:7;justify-content:center;font-size:14px}
   .cta-row{justify-content:center}
   .cta-row .btn{width:100%}
   .hero .cta-row .btn-line{display:none}
@@ -554,7 +563,7 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
   .about-grid,.film-grid,.faq-grid,.contact-grid{grid-template-columns:minmax(0,1fr);gap:40px}
   .channels a{min-width:0;overflow-wrap:anywhere}
   .portrait{max-width:340px;margin-inline:auto}
-  .story-btn{left:50%;translate:-50% 0;bottom:-30px;width:max-content;max-width:92%}
+  .stories{grid-template-columns:1fr}
   .mag{--W:176px}
   .about-copy{padding-top:20px}
   .film-grid{text-align:center}
@@ -660,14 +669,14 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
         <a class="btn btn-line btn-xl" href="https://wa.me/972522457117?text=%D7%94%D7%99%D7%99%20%D7%90%D7%A1%D7%AA%D7%A8%2C%20%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%A1%D7%93%D7%A8%20%D7%95%D7%91%D7%A7%D7%A8%D7%94%20%D7%91%D7%A2%D7%A1%D7%A7%20%D7%A9%D7%9C%D7%99" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>דברו איתי בוואטסאפ</a>
       </div>
       <p class="cta-note" data-hero>מתחילים בשיחת היכרות: מה מטריד אותך, ואיפה כדאי לבדוק קודם.</p>
-      <p class="aud" data-hero><b>לעסקים ולמשפחות</b><span>בקרה פנימית, מקצועית ובלתי תלויה</span></p>
+      <p class="aud" data-hero><b>הגנה כפולה לעסק, לבעליו ולנכסיו</b><span>בקרה פנימית, מקצועית ובלתי תלויה</span></p>
       <ul class="trust" data-hero>
         <li><svg class="ico"><use href="#i-check"/></svg>מעל 30 שנות ניסיון</li>
         <li><svg class="ico"><use href="#i-check"/></svg>מאות עסקים ומשפחות שליווינו</li>
         <li><svg class="ico"><use href="#i-check"/></svg>לא מחליפים רו״ח, משלימים אותו</li>
       </ul>
-      <p class="promise" data-hero><span>יותר שליטה.</span> <span>יותר שקיפות.</span> <span>יותר שקט נפשי.</span></p>
       <p class="secret" data-hero><svg class="ico"><use href="#i-shield"/></svg>סודיות מלאה</p>
+      <p class="promise" data-hero><span>יותר שליטה.</span> <span>יותר שקיפות.</span> <span>יותר שקט נפשי.</span></p>
     </div>
     <div class="hero-visual">
       <div class="frame">
@@ -680,8 +689,8 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
       <div class="hero-cards">
         <div class="card-float finding">
           <span class="tag"><svg class="ico"><use href="#i-lens"/></svg>ממצא מהשטח</span>
-          <span class="num">580,340 ₪</span>
-          <small>שיקים דחויים והוצאות מוכרות שלא נרשמו בספרים</small>
+          <span class="num">700,000 ₪</span>
+          <small>חיובים שגויים שהתגלו בחברת נדל״ן אחת</small>
         </div>
         <div class="card-float statcard"><b>97%</b><small>מהעסקים שבדקנו נמצאו בהם חוסרים ואי סדרים</small></div>
       </div>
@@ -694,7 +703,7 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
   <div class="wrap stat-grid">
     <div class="stat" data-reveal><b><span data-count="97">97</span><em>%</em></b><p>מהעסקים שבדקנו נמצאו בהם חוסרים ואי סדרים</p></div>
     <div class="stat" data-reveal><b style="direction:rtl;justify-content:flex-start"><em>מעל</em> <span data-count="1000000" data-fmt>1,000,000</span> <em>₪</em></b><p>בהוצאות שלא נרשמו, אצל יזם נדל״ן אחד</p></div>
-    <div class="stat" data-reveal><b style="direction:rtl;justify-content:flex-start"><em>מעל</em> <span data-count="30">30</span></b><p>שנות ניסיון בתחום הכספים, ניהול והבראת עסקים</p></div>
+    <div class="stat" data-reveal><b style="direction:rtl;justify-content:flex-start"><em>מעל</em> <span data-count="30">30</span></b><p>שנות ניסיון בכספים, בניהול ובהבראת עסקים. מבקרת פנימית, ומנהלת חשבונות סוג 3 עד למאזן</p></div>
     <div class="stat" data-reveal><b style="direction:rtl;justify-content:flex-start">מאות</b><p>עסקים ומשפחות שליווינו להצלחה, מאז 2017</p></div>
   </div>
 </section>
@@ -707,9 +716,9 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
         <span class="kicker">איך בודקים</span>
         <h2 data-split>רואים את מה שאחרים <span class="hl">מפספסים.</span></h2>
         <p>כל תנועה לבד נראית תקינה. רק ההתאמה בין הכרטסות, הבנקים והספקים חושפת את הכסף שדולף בשקט.</p>
-        <div class="found-count"><b data-found>6</b><span>ממצאים בכרטסות<br>שנבדקו עכשיו מול העיניים שלכם</span></div>
+        <div class="found-count"><b data-found>8</b><span>ממצאים בכרטסות<br>שנבדקו עכשיו מול העיניים שלכם</span></div>
         <ul class="flag-list" aria-hidden="true">
-          <li data-fl="0">חשבונית כפולה</li><li data-fl="1">חסר מספר הקצאה</li><li data-fl="2">ספק כפול</li><li data-fl="3">מע״מ תשומות שלא נדרש</li><li data-fl="4">סיווג שגוי</li><li data-fl="5">אין חשבונית</li>
+          <li data-fl="0">חשבונית כפולה</li><li data-fl="1">חסר מספר הקצאה</li><li data-fl="2">ספק כפול</li><li data-fl="3">מע״מ תשומות שלא נדרש</li><li data-fl="4">תשלום שגוי</li><li data-fl="5">סיווג שגוי</li><li data-fl="6">צ׳ק ללא אישור</li><li data-fl="7">אין חשבונית</li>
         </ul>
       </div>
       <div class="ledger-wrap">
@@ -724,14 +733,14 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
           <div class="lrow" data-flag="1" role="row"><span role="cell">15.07</span><span role="cell">חשבונית מס, קמפיין</span><span role="cell">2093</span><span role="cell">7,316.00</span><em class="flag" role="cell">חסר מס׳ הקצאה</em></div>
           <div class="lrow grp" data-flag="2" role="row"><span role="cell" aria-colspan="4"><i>כרטסת ספק</i> א. ב. שיווק ופרסום</span><em class="flag" role="cell">ספק כפול</em></div>
           <div class="lrow" role="row"><span role="cell">18.07</span><span role="cell">חשבונית מס, עיצוב</span><span role="cell">2107</span><span role="cell">2,360.00</span><span role="cell"></span></div>
-          <div class="lrow grp" role="row"><span role="cell" aria-colspan="5"><i>כרטסת הוצאות</i> שכירות משרד</span></div>
-          <div class="lrow" role="row"><span role="cell">01.07</span><span role="cell">שכירות חודש יולי</span><span role="cell">1102</span><span role="cell">4,800.00</span><span role="cell"></span></div>
-          <div class="lrow grp" role="row"><span role="cell" aria-colspan="5"><i>כרטסת הוצאות</i> תוכנה ורישוי</span></div>
-          <div class="lrow" data-flag="3" role="row"><span role="cell">03.08</span><span role="cell">רישיון שנתי</span><span role="cell">5560</span><span role="cell">4,248.00</span><em class="flag" role="cell">מע״מ לא נדרש</em></div>
+          <div class="lrow grp" role="row"><span role="cell" aria-colspan="5"><i>כרטסת ספק</i> שירותי ניקיון</span></div>
+          <div class="lrow" data-flag="3" role="row"><span role="cell">02.08</span><span role="cell">חשבונית מס</span><span role="cell">7741</span><span role="cell">2,597.00</span><em class="flag" role="cell">מע״מ לא נדרש</em></div>
+          <div class="lrow" data-flag="4" role="row"><span role="cell">30.08</span><span role="cell">תשלום לספק</span><span role="cell">7741</span><span role="cell">5,297.00</span><em class="flag" role="cell">תשלום שגוי</em></div>
           <div class="lrow grp" role="row"><span role="cell" aria-colspan="5"><i>כרטסת הוצאות</i> ציוד משרדי</span></div>
-          <div class="lrow" data-flag="4" role="row"><span role="cell">19.08</span><span role="cell">טיפול ברכב החברה</span><span role="cell">6012</span><span role="cell">4,350.00</span><em class="flag" role="cell">סיווג שגוי</em></div>
+          <div class="lrow" data-flag="5" role="row"><span role="cell">19.08</span><span role="cell">טיפול ברכב החברה</span><span role="cell">6012</span><span role="cell">4,350.00</span><em class="flag" role="cell">סיווג שגוי</em></div>
           <div class="lrow grp" role="row"><span role="cell" aria-colspan="5"><i>כרטסת ספק</i> חומרי גלם</span></div>
-          <div class="lrow" data-flag="5" role="row"><span role="cell">14.09</span><span role="cell">העברה בנקאית לספק</span><span role="cell">—</span><span role="cell">18,400.00</span><em class="flag" role="cell">אין חשבונית</em></div>
+          <div class="lrow" data-flag="6" role="row"><span role="cell">07.09</span><span role="cell">צ׳ק לספק</span><span role="cell">1048</span><span role="cell">8,900.00</span><em class="flag" role="cell">יצא ללא אישור</em></div>
+          <div class="lrow" data-flag="7" role="row"><span role="cell">14.09</span><span role="cell">העברה בנקאית לספק</span><span role="cell">—</span><span role="cell">18,400.00</span><em class="flag" role="cell">אין חשבונית</em></div>
           </div>
           <div class="ledger-note">להמחשה בלבד, לא נתוני לקוח. חשבונית מס מעל 5,000 ₪ לפני מע״מ צריכה מספר הקצאה, אחרת לא ניתן לקזז את המע״מ שלה.</div>
         </div>
@@ -745,7 +754,7 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
   <div class="fx"></div>
   <div class="wrap">
     <div class="sec-head center">
-      <span class="kicker">הגנה כפולה</span>
+      <span class="kicker">הגנה כפולה לעסק, לבעליו ולנכסיו</span>
       <h2 data-split>לא מחליפים את רואה החשבון. <span class="hl">משלימים אותו.</span></h2>
       <p data-reveal>הוא מדווח על מה שכבר קרה. אנחנו שומרים על מה שיקרה.</p>
     </div>
@@ -763,12 +772,17 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
         <h3>הבקרה שלנו <small>העתיד</small></h3>
         <ul>
           <li><svg class="ico"><use href="#i-check"/></svg>בודקת כרטסות, יתרות, בנקים ותהליכי רכש</li>
-          <li><svg class="ico"><use href="#i-check"/></svg>מחפשת את מה שלא רואים: חוסרים, כפילויות וחריגות</li>
+          <li><svg class="ico"><use href="#i-check"/></svg>מחפשת את מה שלא רואים: חוסרים, כפילויות, חריגות, טעויות ושגיאות</li>
           <li><svg class="ico"><use href="#i-check"/></svg>עובדת בזמן אמת, כשעוד אפשר לתקן ולחסוך</li>
         </ul>
       </div>
     </div>
-    <p class="compare-note" data-reveal>חברות גדולות מחזיקות מחלקת בקרה פנימית. עכשיו גם לעסק שלך יש את ההגנה הזו, <span class="gold">בלי לפתוח מחלקה שלמה.</span></p>
+    <div class="shield" data-reveal>
+      <h3>טעות בספרים לא נגמרת בכסף</h3>
+      <p>היא יכולה להפוך לקנס, ולפעמים גם לחשיפה פלילית של בעל העסק. הבקרה עוזרת לגלות אותה בזמן, ולתקן לפני שהיא הופכת להפסד.</p>
+      <ul><li><svg class="ico"><use href="#i-check"/></svg>תשלום כפול או שגוי</li><li><svg class="ico"><use href="#i-check"/></svg>חישוב לא נכון</li><li><svg class="ico"><use href="#i-check"/></svg>הוצאות שלא נרשמו</li><li><svg class="ico"><use href="#i-check"/></svg>קנסות וחשיפה פלילית</li><li><svg class="ico"><use href="#i-check"/></svg>התנהלות לקויה</li><li><svg class="ico"><use href="#i-check"/></svg>סיכונים שלא רואים מבפנים</li></ul>
+    </div>
+    <p class="compare-note" data-reveal>חברות גדולות מחזיקות מחלקת ביקורת פנימית. לעסק שלך יש אותנו: בקרה חיצונית ובלתי תלויה, <span class="gold">בלי לפתוח מחלקה שלמה.</span></p>
   </div>
 </section>
 
@@ -778,7 +792,7 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
     <div class="sec-head">
       <span class="kicker">השירותים</span>
       <h2 data-split>בקרה פנימית <span class="hl">להמראה עסקית</span> ומשפחתית.</h2>
-      <p data-reveal>חמישה תחומי בקרה, ולצידם הרצאות וקורסים. כל אחד מהם הוא שכבת הגנה על הכסף שלך.</p>
+      <p data-reveal>ארבעה תחומי בקרה לעסק, ולצידם ליווי משפחות, הרצאות וקורסים. כל אחד מהם הוא שכבת הגנה על הכסף שלך.</p>
     </div>
     <div class="svc">
       <div class="svc-tabs" role="tablist" aria-label="השירותים">
@@ -786,7 +800,7 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
         <button class="svc-tab" role="tab" aria-selected="false" aria-controls="p1" id="t1"><i>02</i>בקרה עסקית</button>
         <button class="svc-tab" role="tab" aria-selected="false" aria-controls="p2" id="t2"><i>03</i>בקרת רכש</button>
         <button class="svc-tab" role="tab" aria-selected="false" aria-controls="p3" id="t3"><i>04</i>בקרה על הבנקים</button>
-        <button class="svc-tab" role="tab" aria-selected="false" aria-controls="p4" id="t4"><i>05</i>הגנה על ההון המשפחתי</button>
+        <button class="svc-tab" role="tab" aria-selected="false" aria-controls="p4" id="t4"><i>05</i>ליווי משפחות</button>
         <button class="svc-tab" role="tab" aria-selected="false" aria-controls="p5" id="t5"><i>06</i>הרצאות על כסף</button>
         <button class="svc-tab" role="tab" aria-selected="false" aria-controls="p6" id="t6"><i>07</i>קורסים</button>
       </div>
@@ -795,7 +809,7 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
           <span class="p-ico"><svg class="ico"><use href="#i-lens"/></svg></span>
           <h3>בקרה חשבונאית, <span>ליציבות שלך</span></h3>
           <p>סקירה מעמיקה לספרי העסק ולרישומי הנהלת החשבונות, כדי לאתר טעויות רישום וחיוב, חוסרים, כפילויות ותשלומים שגויים.</p>
-          <div class="svc-cols"><div><b>מה בודקים</b><p>כרטסות, לשלמות ההוצאות וההכנסות ולנכונות המידע. עוצרים זליגת כספים בזמן אמת.</p></div><div><b>התוצאה</b><p>חיסכון כספי מוכח, מחשיפת תשלומי מס מיותרים, טעויות בתשלומים או מידע חסר.</p></div></div>
+          <div class="svc-cols"><div><b>מה בודקים</b><p>כרטסות, לשלמות ההוצאות וההכנסות ולנכונות המידע. עוצרים זליגת כספים בזמן אמת.</p></div><div><b>התוצאה</b><p>חיסכון כספי מוכח. מניעת סיכונים, קנסות, טעויות בתשלומים וחוסרים.</p></div></div>
           <a class="btn btn-gold" href="#contact">רוצה שקט נפשי <span class="arrow">←</span></a>
         </div>
         <div class="svc-panel" role="tabpanel" id="p1" aria-labelledby="t1">
@@ -821,10 +835,10 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
         </div>
         <div class="svc-panel" role="tabpanel" id="p4" aria-labelledby="t4">
           <span class="p-ico"><svg class="ico"><use href="#i-home"/></svg></span>
-          <h3>הגנה על ההון המשפחתי, <span>המבקרת האישית שלך</span></h3>
-          <p>כלי הבקרה המקצועיים מהעולם העסקי, ישר אל ההון המשפחתי שלך, כדי שאף שקל לא ייפול בין הכיסאות.</p>
-          <div class="svc-cols"><div><b>מה בודקים</b><p>חשבונות בנק, עמלות, ריביות, הלוואות ומשכנתאות. תיקי ביטוח והשקעות ודמי ניהול. בדיקה אסטרטגית לפרישה שקטה ובטוחה.</p></div><div><b>התוצאה</b><p>חיסכון כספי שנשאר במשפחה, במקום להפוך לכסף אבוד.</p></div></div>
-          <a class="btn btn-gold" href="#contact">עתיד בטוח למשפחה שלי <span class="arrow">←</span></a>
+          <h3>ליווי משפחות, <span>ליציבות ושקט כלכלי</span></h3>
+          <p>לא רק מספרים. דרך חשיבה, התנהלות והרגלים. משנים את הדרך שבה הבית מתנהל עם כסף, צעד אחר צעד.</p>
+          <div class="svc-cols"><div><b>מה עושים</b><p>רואים את כל התמונה, בונים תקציב ותזרים לבית, מדברים על כסף בגובה העיניים ובונים כרית ביטחון.</p></div><div><b>התוצאה</b><p>פחות לחץ, יותר ודאות, ומשפחה שמחליטה על הכסף שלה ביחד.</p></div></div>
+          <a class="btn btn-gold" href="families/">על ליווי המשפחות <span class="arrow">←</span></a>
         </div>
         <div class="svc-panel" role="tabpanel" id="p5" aria-labelledby="t5">
           <span class="p-ico"><svg class="ico"><use href="#i-mic"/></svg></span>
@@ -836,8 +850,8 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
         <div class="svc-panel" role="tabpanel" id="p6" aria-labelledby="t6">
           <span class="p-ico"><svg class="ico"><use href="#i-book"/></svg></span>
           <h3>קורסים, <span>צעד אחר צעד</span></h3>
-          <p>קורסים מעשיים בקבוצה, שבהם כל אחת בונה את התמונה הכלכלית שלה, על המספרים שלה.</p>
-          <div class="svc-cols"><div><b>העצמאות שלך</b><p>קורס לעצמאות כלכלית לנשים. חמישה מפגשים, מאמונות על כסף ועד תוכנית אישית ל־90 יום.</p></div><div><b>עסק בלי סימני שאלה?</b><p>קורס לבעלות עסקים. שבעה מפגשים: מחיר, תקציב, תזרים, מוסדות ובנק.</p></div></div>
+          <p>קורסים מעשיים בקבוצה, שבהם עובדים על המספרים שלכם, ולא על דוגמה של מישהו אחר.</p>
+          <div class="svc-cols"><div><b>העצמאות שלך</b><p>קורס לעצמאות כלכלית לנשים. חמישה מפגשים, מאמונות על כסף ועד תוכנית אישית ל־90 יום.</p></div><div><b>עסק בלי סימני שאלה?</b><p>קורס לבעלי ולבעלות עסקים. שבעה מפגשים: מחיר, תקציב, תזרים, מוסדות ובנק.</p></div></div>
           <a class="btn btn-gold" href="lectures/#courses">לתוכנית הקורסים <span class="arrow">←</span></a>
         </div>
       </div>
@@ -859,6 +873,7 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
     <div class="ticket" data-card>
       <small>מחיר מבצע</small>
       <span class="price">2,777 ₪ <span>+ מע״מ</span></span>
+      <p class="fee-note">ועוד 17% עמלת הצלחה, רק על מה שנמצא מעל 7,777 ₪</p>
       <hr>
       <ul>
         <li><svg class="ico"><use href="#i-check"/></svg>בדיקת כרטסות ויתרות</li>
@@ -915,11 +930,11 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
     </div>
     <div class="case-grid">
       <article class="case" data-card>
-        <span class="quote">״שכחתי לרשום את המסמכים האלה״</span>
-        <span class="big"><span data-count="580340" data-fmt>580,340</span> <em>₪</em></span>
-        <span class="what">שלא נרשמו בספרים</span>
-        <p>שיקים דחויים שלא נרשמו, והוצאות מוכרות שנשכחו.</p>
-        <span class="caught"><b>מה תפס את זה:</b> התאמות בכרטסות הספקים.</span>
+        <span class="quote">הוצאות שנשארו מחוץ לספרים</span>
+        <span class="big"><em>מעל</em> <span data-count="1000000" data-fmt>1,000,000</span> <em>₪</em></span>
+        <span class="what">אצל יזם נדל״ן אחד</span>
+        <p>הוצאות מוכרות שלא נרשמו. הוצאה שלא נרשמת מגדילה את הרווח על הנייר, ואת המס שמשלמים.</p>
+        <span class="caught"><b>מה תפס את זה:</b> בדיקת הכרטסות.</span>
       </article>
       <article class="case" data-card>
         <span class="quote">משכורת שהגיעה לפנסיה</span>
@@ -949,7 +964,7 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
     <div class="steps">
       <div class="rail"><i></i></div>
       <img class="roll" src="assets/img/coin.webp" alt="">
-      <div class="step" data-n="1" data-reveal><h3>שיחת היכרות</h3><p>מבינים מה מטריד אותך ובאיזה תחום כדאי להתחיל: ספרים, בנקים, רכש או ההון המשפחתי.</p></div>
+      <div class="step" data-n="1" data-reveal><h3>שיחת היכרות</h3><p>מבינים מה מטריד אותך ובאיזה תחום כדאי להתחיל: ספרים, בנקים, רכש או ההתנהלות בבית.</p></div>
       <div class="step" data-n="2" data-reveal><h3>העברת החומר</h3><p>כרטסות, דפי בנק ומסמכים, בהעברה מאובטחת. לפעמים נבקש כרטסת נגדית או פרטים נוספים.</p></div>
       <div class="step" data-n="3" data-reveal><h3>הבדיקה</h3><p>בדיקת כרטסות ויתרות, התאמות ותהליכים. באחריות, במקצועיות ובסודיות מלאה.</p></div>
       <div class="step" data-n="4" data-reveal><h3>דוח ממצאים ושיחת סיכום</h3><p>מסמך מסודר עם סכומים מדויקים: מה נמצא, מה לתקן, ואיך מונעים דליפות עתידיות.</p></div>
@@ -962,11 +977,18 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
   <div class="wrap about-grid">
     <div class="portrait" data-reveal>
       <div class="ph"><img src="assets/img/esther-portrait.webp" alt="אסתר שפורקר"></div>
+      <div class="stories">
       <button class="story-btn" data-video="#v-girl">
         <span class="thumb"><img src="assets/video/girl-story.webp" alt=""><svg class="ico"><use href="#i-play"/></svg></span>
         <span><b>״הייתי בת שמונה.״</b><small>הסיפור שמאחורי הדיוק · 45 שניות</small></span>
       </button>
+      <button class="story-btn" data-video="#v-dad">
+        <span class="thumb"><img src="assets/video/dad-story.webp" alt=""><svg class="ico"><use href="#i-play"/></svg></span>
+        <span><b>״בגיל 12, עם אבא״</b><small>להתמקח בשדרות הר ציון · 35 שניות</small></span>
+      </button>
+      </div>
       <video id="v-girl" src="assets/video/girl-story.mp4" poster="assets/video/girl-story.webp" preload="none" playsinline hidden></video>
+      <video id="v-dad" src="assets/video/dad-story.mp4" poster="assets/video/dad-story.webp" preload="none" playsinline hidden></video>
     </div>
     <div class="about-copy">
       <span class="kicker">אודות</span>
@@ -974,9 +996,9 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
       <p data-reveal>אני אסתר שפורקר, מייסדת המרכז לניהול ובקרה חשבונאית מאז 2017. אני עובדת עם מספרים יותר מ־30 שנה, תמיד ישירות מול הבעלים והמנכ״לים, אלה שהכסף שלהם היה על השולחן.</p>
       <p data-reveal>מצאתי טעויות, ייעלתי ושיקמתי עסקים, וחסכתי כספים בהיקף של עשרות מיליוני שקלים. בשנת 2007 נכנסתי לעסק המשפחתי שלנו בתקופת משבר כלכלי קשה ועם חובות כבדים, והחזרתי אותו לרווחיות מלאה.</p>
       <ul class="creds" data-reveal>
-        <li><svg class="ico"><use href="#i-check"/></svg>הנהלת חשבונות סוג 3 עד מאזן, כולל ידע נרחב בחשבות שכר</li>
-        <li><svg class="ico"><use href="#i-check"/></svg>הכשרה ותעודה בביקורת פנימית מטעם לשכת המבקרים הפנימיים בישראל (IIA), וחברה בלשכה</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>תעודה בביקורת פנימית מטעם לשכת המבקרים הפנימיים בישראל (IIA), וחברה בלשכה</li>
         <li><svg class="ico"><use href="#i-check"/></svg>תעודת דירקטורים לחברות פרטיות, ציבוריות וממשלתיות</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>הנהלת חשבונות סוג 3 עד למאזן, כולל ידע נרחב במשכורות ובחשבות שכר</li>
       </ul>
       <p class="sign" data-reveal>אסתר שפורקר<small>המרכז לניהול ובקרה חשבונאית</small></p>
     </div>
@@ -1005,9 +1027,9 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
       <h2 data-split>לכל מי שהכסף שלו <span class="hl">צריך שומר.</span></h2>
     </div>
     <div class="who-grid">
-      <div class="who" data-card><span class="w-ico"><svg class="ico"><use href="#i-chart"/></svg></span><h3>עסקים וחברות</h3><p>עצמאים וחברות שרוצים לדעת מה באמת קורה בספרים, לפני הדוח השנתי.</p></div>
-      <div class="who" data-card><span class="w-ico"><svg class="ico"><use href="#i-building"/></svg></span><h3>חברות נדל״ן</h3><p>פרויקטים, ספקים ותשלומים רבים. בדיוק המקום שבו כסף נופל בין הכיסאות.</p></div>
-      <div class="who" data-card><span class="w-ico"><svg class="ico"><use href="#i-home"/></svg></span><h3>משפחות</h3><p>בנקים, משכנתאות, ביטוחים והשקעות. ביטחון שהכסף שלכם מנוהל נכון ובשקיפות.</p></div>
+      <div class="who" data-card><span class="w-ico"><svg class="ico"><use href="#i-chart"/></svg></span><h3>עסקים וחברות</h3><p>עצמאים וחברות שרוצים לדעת מה באמת קורה מאחורי המספרים, כדי לקבל יותר שליטה, יותר שקיפות ויותר שקט נפשי.</p></div>
+      <div class="who" data-card><span class="w-ico"><svg class="ico"><use href="#i-building"/></svg></span><h3>חברות נדל״ן</h3><p>פרויקטים לבנייה, ספקים רבים ותשלומים בסכומים גדולים. בדיוק שם כסף נופל בין הכיסאות, ושם בקרה מחזירה את עצמה.</p></div>
+      <div class="who" data-card><span class="w-ico"><svg class="ico"><use href="#i-home"/></svg></span><h3>משפחות</h3><p>ליווי אישי שמשנה את דרך החשיבה וההתנהלות עם כסף, עד ליציבות ולשקט כלכלי. <a href="families/" style="color:#0A6153;font-weight:700;text-decoration:underline;text-underline-offset:4px">על ליווי המשפחות</a></p></div>
     </div>
   </div>
 </section>
@@ -1016,7 +1038,7 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
   <div class="wrap">
     <div class="sec-head">
       <span class="kicker">מרכז למידה</span>
-      <h2 data-split>לדעת יותר, <span class="hl">לשלם פחות.</span></h2>
+      <h2 data-split>לדעת יותר, לשלם פחות, <span class="hl">להרוויח יותר.</span></h2>
     </div>
     <div class="learn-grid">
       <a class="post" href="post/הדבר-שאף-אחד-לא-מספר-לך-על-ניהול-עסק-מצליח/" data-card><small>חדש בבלוג</small><b>הדבר שאף אחד לא מספר לך על ניהול עסק מצליח</b><span>לקריאה ←</span></a>
@@ -1039,7 +1061,7 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
       <details data-reveal><summary>למי זה מתאים?<i></i></summary><p>לעסקים, לחברות נדל״ן ולמשפחות שרוצים ביטחון, שקיפות ושקט נפשי.</p></details>
       <details data-reveal><summary>מה מקבלים בסוף?<i></i></summary><p>דוח ממצאים והמלצות עם סכומים מדויקים: מה נמצא, מה לתקן ואיך חוסכים. ובנוסף, שיחת סיכום אישית.</p></details>
       <details data-reveal><summary>מה עם סודיות?<i></i></summary><p>כל המידע מטופל בסודיות מלאה ואינו מועבר לצד שלישי, למעט ככל שנדרש על פי דין.</p></details>
-      <details data-reveal><summary>ומה אם לא נמצא כלום?<i></i></summary><p>זה קורה לעתים רחוקות מאוד. וגם אז יוצאים עם תמונה ברורה שלא הייתה לכם קודם.</p></details>
+      <details data-reveal><summary>ומה אם לא נמצא כלום?<i></i></summary><p>זה קורה לעתים רחוקות מאוד. וגם אז יוצאים עם תמונת מצב אמינה ונכונה של העסק, ועם תשובה לשאלה שכמעט אף אחד לא בודק: האם מי שמטפל בכסף שלך עובד במקצועיות, באמינות וביושרה. במקרה כזה משלמים רק את מחיר הבסיס, בלי עמלה.</p></details>
     </div>
   </div>
 </section>
@@ -1048,7 +1070,7 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
   <div class="wrap contact-grid">
     <div>
       <span class="kicker">צור קשר</span>
-      <h2 data-split>הגנה כפולה לעסק ולבית שלך <span class="hl">מתחילה בשיחה אחת.</span></h2>
+      <h2 data-split>הגנה כפולה לעסק, לבעליו ולנכסיו <span class="hl">מתחילה בשיחה אחת.</span></h2>
       <p class="lead" data-reveal>ספרו לי מה מטריד אתכם, ונבדוק יחד מאיפה כדאי להתחיל.</p>
       <div class="channels" data-reveal>
         <a href="https://wa.me/972522457117?text=%D7%94%D7%99%D7%99%20%D7%90%D7%A1%D7%AA%D7%A8%2C%20%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%A1%D7%93%D7%A8%20%D7%95%D7%91%D7%A7%D7%A8%D7%94%20%D7%91%D7%A2%D7%A1%D7%A7%20%D7%A9%D7%9C%D7%99" target="_blank" rel="noopener"><span class="c-ico wa"><svg class="ico"><use href="#i-wa"/></svg></span><span dir="ltr">052-2457117</span></a>
@@ -1065,7 +1087,7 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
         <p>משאירים פרטים, ואסתר חוזרת אליכם.</p>
         <label class="field"><span>שם מלא</span><input name="שם" autocomplete="name" required></label>
         <label class="field"><span>טלפון</span><input name="טלפון" type="tel" autocomplete="tel" inputmode="tel" required></label>
-        <label class="field"><span>על מה מדובר?</span><select name="נושא"><option>עסק או חברה</option><option>חברת נדל״ן</option><option>הון משפחתי</option><option>הרצאה או קורס</option><option>בדיקת ספרים לפני סוף השנה</option></select></label>
+        <label class="field"><span>על מה מדובר?</span><select name="נושא"><option>עסק או חברה</option><option>חברת נדל״ן</option><option>ליווי משפחה</option><option>הרצאה או קורס</option><option>בדיקת ספרים לפני סוף השנה</option></select></label>
         <button class="btn btn-gold btn-xl" type="submit">לתיאום שיחת היכרות <span class="arrow">←</span></button>
         <span class="secure"><svg class="ico"><use href="#i-lock"/></svg>דיסקרטיות מלאה. לא מעבירים לצד שלישי. <a href="הגנת-הפרטיות/" style="text-decoration:underline">מדיניות הפרטיות</a></span>
       </form>
@@ -1083,7 +1105,8 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
       <img src="assets/img/logo-light.webp" alt="E.S המרכז לניהול ובקרה חשבונאית">
       <nav aria-label="קישורים">
         <a href="#services">השירותים</a><a href="#about">אודות</a><a href="blog/">מרכז למידה</a><a href="#calc">מחשבונים</a><a href="#contact">צור קשר</a><a href="general-4/">נגישות</a><a href="הגנת-הפרטיות/">הגנת הפרטיות</a>
-      <a href="lectures/">הרצאות וקורסים</a><a href="cases/">מקרים מהשטח</a></nav>
+      <a href="lectures/">הרצאות וקורסים</a><a href="families/">ליווי משפחות</a><a href="cases/">מקרים מהשטח</a></nav>
+      <div class="social"><a href="https://www.instagram.com/esther_shporker/" target="_blank" rel="noopener" aria-label="אינסטגרם"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></svg></a><a href="https://www.facebook.com/E.S.Business.Control" target="_blank" rel="noopener" aria-label="פייסבוק"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.6 21v-7.6h2.6l.4-3.1h-3V8.4c0-.9.3-1.5 1.6-1.5h1.6V4.1c-.3 0-1.2-.1-2.3-.1-2.4 0-4 1.4-4 4v2.3H7.9v3.1h2.6V21z" fill="currentColor"/></svg></a></div>
       <span>שומרים על העתיד שלך: ביטחון אישי, עסקי ומשפחתי</span>
     </div>
     <p class="disclaimer">הבקרה לא מחליפה את רואה החשבון שלך אלא משלימה אותו. אין לראות בבקרה ביקורת של רואה חשבון מבקר. © E.S המרכז לניהול ובקרה חשבונאית</p>
@@ -1144,7 +1167,7 @@ onScroll();
     $('foundOut').textContent = ils(x); range.setAttribute('aria-valuetext', ils(x));
     $('fee').textContent = ils(fee);
     $('keep').textContent = keep > 0 ? ils(keep) : 'תמונת מצב';
-    $('calcExplain').textContent = x === 0 ? `לא נמצא חיסכון: משלמים ${ils(BASE)} ומקבלים דוח ממצאים והמלצות ושיחת סיכום.`
+    $('calcExplain').textContent = x === 0 ? `לא נמצא חיסכון? משלמים רק ${ils(BASE)}, ומקבלים תמונת מצב אמינה ונכונה של העסק, דוח מסודר ושיחת סיכום.`
       : x <= THRESH ? `עד ${ils(THRESH)} משלמים רק את מחיר הבסיס, ${ils(BASE)}, בלי עמלה.`
       : `מחיר בסיס ${ils(BASE)}, ועוד 17% על ${ils(x - THRESH)} שמעל ${ils(THRESH)}.`;
     presets.forEach(b => b.setAttribute('aria-pressed', +b.dataset.v === x));
