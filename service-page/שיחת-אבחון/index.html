@@ -15,6 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Hebrew:wght@500;600;700&family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/css/inner.css">
+<script src="../../assets/js/a11y.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">דילוג לתוכן</a>
@@ -26,7 +27,6 @@
       <a href="../../services/">השירותים</a>
       <a href="../../blank-1/">אודות</a>
       <a href="../../blog/">מרכז למידה</a>
-      <a href="../../blank-4/">מחשבונים</a>
       <a href="../../blank-3/">צור קשר</a>
     </nav>
     <div class="actions">
@@ -35,7 +35,7 @@
     </div>
   </div>
 </header>
-<main id="main">
+<main id="main" tabindex="-1" style="outline:none">
 <section class="top">
   <div class="wrap">
     <nav class="crumbs" aria-label="מיקום באתר"><a href="../../">בית</a> / <a href="../../services/">השירותים</a> / שיחת אבחון</nav>
@@ -48,8 +48,8 @@
 <h2>תיאום שיחת אבחון</h2>
 <label class="field"><span>שם מלא</span><input name="שם" autocomplete="name" required></label>
 <label class="field"><span>טלפון</span><input name="טלפון" type="tel" autocomplete="tel" inputmode="tel" required></label>
-<label class="field"><span>דואר אלקטרוני</span><input name="email" type="email" autocomplete="email"></label>
-<label class="field"><span>הודעה</span><textarea name="הודעה" rows="4"></textarea></label>
+<label class="field"><span>דואר אלקטרוני (לא חובה)</span><input name="email" type="email" autocomplete="email"></label>
+<label class="field"><span>הודעה (לא חובה)</span><textarea name="הודעה" rows="4"></textarea></label>
 <button class="btn btn-gold" type="submit">לתיאום השיחה</button></form>
 <p class="form-error" role="alert" hidden>משהו לא עבר. אפשר לכתוב לאסתר ישר <a href="https://wa.me/972522457117?text=%D7%94%D7%99%D7%99%20%D7%90%D7%A1%D7%AA%D7%A8%2C%20%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%A1%D7%93%D7%A8%20%D7%95%D7%91%D7%A7%D7%A8%D7%94%20%D7%91%D7%A2%D7%A1%D7%A7%20%D7%A9%D7%9C%D7%99" target="_blank" rel="noopener" style="text-decoration:underline">בוואטסאפ</a>.</p>
 <div class="form-thanks" tabindex="-1"><h2>תודה, קיבלנו.</h2><p>אסתר תחזור אליכם בהקדם.</p></div></div></div></section>
@@ -58,7 +58,7 @@
   <div class="wrap">
     <div class="footer-in">
       <img src="../../assets/img/logo-light.webp" alt="E.S המרכז לניהול ובקרה חשבונאית">
-      <nav aria-label="קישורים"><a href="../../services/">השירותים</a><a href="../../blank-1/">אודות</a><a href="../../blog/">מרכז למידה</a><a href="../../blank-4/">מחשבונים</a><a href="../../blank-3/">צור קשר</a><a href="../../general-4/">נגישות</a><a href="../../הגנת-הפרטיות/">הגנת הפרטיות</a></nav>
+      <nav aria-label="קישורים"><a href="../../services/">השירותים</a><a href="../../blank-1/">אודות</a><a href="../../blog/">מרכז למידה</a><a href="../../blank-3/">צור קשר</a><a href="../../general-4/">נגישות</a><a href="../../הגנת-הפרטיות/">הגנת הפרטיות</a></nav>
       <span>שומרים על העתיד שלך: ביטחון אישי, עסקי ומשפחתי</span>
     </div>
     <p class="disclaimer">הבקרה לא מחליפה את רואה החשבון שלך אלא משלימה אותו. אין לראות בבקרה ביקורת של רואה חשבון מבקר. © E.S המרכז לניהול ובקרה חשבונאית</p>
@@ -68,14 +68,15 @@
 document.querySelectorAll('.lead-form').forEach(f => f.addEventListener('submit', async e => {
   e.preventDefault();
   const card = f.closest('.form-card'), btn = f.querySelector('[type=submit]'), err = card.querySelector('.form-error');
-  btn.disabled = true; err.hidden = true;
+  const label = btn.innerHTML;
+  btn.disabled = true; btn.setAttribute('aria-busy', 'true'); btn.textContent = 'שולחים…'; err.hidden = true;
   try {
-    const res = await fetch('https://formsubmit.co/ajax/es.service.business@gmail.com', { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(f) });
+    const res = await fetch('https://formsubmit.co/ajax/es.service.business@gmail.com', { signal: AbortSignal.timeout(60000), method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(f) });
     const data = await res.json().catch(() => ({}));
     if (!res.ok || String(data.success) !== 'true') throw new Error(data.message || res.status);
     card.classList.add('sent');
     card.querySelector('.form-thanks').focus();
-  } catch (_) { err.hidden = false; } finally { btn.disabled = false; }
+  } catch (_) { err.hidden = false; } finally { btn.disabled = false; btn.removeAttribute('aria-busy'); btn.innerHTML = label; }
 }));
 </script>
 </body>

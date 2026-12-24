@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="he" dir="rtl">
+<html lang="he" dir="rtl" data-a11y-reload>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,6 +7,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:title" content="המרכז לניהול ובקרה חשבונאית: רואה החשבון מדווח על העבר, אנחנו שומרים לך על העתיד">
 <meta property="og:description" content="בקרה פנימית חיצונית ובלתי תלויה לעסקים, לחברות נדל״ן ולמשפחות. 30+ שנות ניסיון.">
+<script src="assets/js/a11y.js"></script>
 <script>document.documentElement.classList.add('anim-pending', 'js'); setTimeout(() => document.documentElement.classList.remove('anim-pending'), 2500);</script>
 <link rel="icon" href="assets/img/favicon.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,6 +22,10 @@
   --line:rgba(20,35,59,.12);--shadow:0 30px 70px -30px rgba(8,16,30,.55);--hdr:76px;--promo:36px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+.paper-bg :focus-visible,.learn :focus-visible,.about :focus-visible,.yearend :focus-visible,.form-card :focus-visible,.hdr.is-solid :focus-visible,.mbar :focus-visible{outline-color:var(--navy)}
+.skip{position:absolute;right:-999px;top:0;z-index:99;background:var(--gold);color:var(--navy-0);padding:10px 18px;font-weight:700}
+.skip:focus{right:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{font-family:'Heebo',system-ui,sans-serif;background:var(--navy-1);color:var(--ink);overflow-x:clip;line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
 img,video{display:block;max-width:100%}
@@ -40,7 +45,7 @@ h2{font-size:clamp(34px,4.6vw,62px)}
 .sec-head p{font-size:clamp(17px,1.45vw,20px);color:var(--muted);margin-top:16px}
 .dark{color:var(--ivory)}
 .dark .sec-head p{color:rgba(246,241,231,.72)}
-.kicker{display:inline-flex;align-items:center;gap:12px;font-weight:700;font-size:14px;letter-spacing:.04em;color:#84652F;margin-bottom:18px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-weight:700;font-size:14px;letter-spacing:.04em;color:#6F5424;margin-bottom:18px}
 .kicker::before{content:"";width:34px;height:1.5px;background:currentColor}
 .dark .kicker{color:var(--gold)}
 .gold{color:var(--gold)}
@@ -339,12 +344,12 @@ html:not(.gsap) .lrow[data-flag] .flag{opacity:1;scale:1}
 .who p{color:var(--muted);margin-top:8px;font-size:16.5px}
 
 /* Learn */
-.learn-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.learn-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .post{border-radius:20px;padding:26px 24px;background:var(--paper);box-shadow:inset 0 0 0 1px var(--line);display:flex;flex-direction:column;min-height:230px;transition:box-shadow .3s,translate .3s}
 .post:hover{translate:0 -4px;box-shadow:inset 0 0 0 1px var(--gold)}
 .post small{color:var(--teal-d);font-weight:700;font-size:13px}
 .post b{font-family:'IBM Plex Sans Hebrew','Heebo',sans-serif;font-size:21px;line-height:1.35;margin-top:10px}
-.post span{margin-top:auto;padding-top:16px;font-weight:700;font-size:15px;color:var(--gold-d)}
+.post span{margin-top:auto;padding-top:16px;font-weight:700;font-size:15px;color:#6F5424}
 .post.calc{background:var(--navy);color:var(--ivory)}
 .post.calc small{color:var(--teal-l)}
 .post.calc span{color:var(--gold-2)}
@@ -375,7 +380,7 @@ html:not(.gsap) .lrow[data-flag] .flag{opacity:1;scale:1}
 .form-card form > p{color:var(--muted);margin:6px 0 20px}
 .field{display:block;margin-bottom:14px}
 .field span{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
-.field input,.field select{width:100%;font:inherit;padding:14px 16px;border-radius:12px;border:1.5px solid var(--line);background:#fff;color:var(--ink);outline:none;transition:border-color .2s}
+.field input,.field select{width:100%;font:inherit;padding:14px 16px;border-radius:12px;border:1.5px solid #7C8291;background:#fff;color:var(--ink);transition:border-color .2s}
 .field input:focus,.field select:focus{border-color:var(--gold)}
 .form-card .btn{width:100%;margin-top:6px}
 .secure{display:flex;gap:8px;align-items:center;justify-content:center;margin-top:14px;font-size:13.5px;color:var(--muted)}
@@ -392,7 +397,7 @@ html:not(.gsap) .lrow[data-flag] .flag{opacity:1;scale:1}
 .footer img{height:46px;width:auto}
 .footer nav{display:flex;gap:20px;flex-wrap:wrap}
 .footer a:hover{color:var(--gold-2)}
-.disclaimer{margin-top:24px;font-size:12.5px;color:rgba(246,241,231,.45);max-width:860px}
+.disclaimer{margin-top:24px;font-size:12.5px;color:rgba(246,241,231,.65);max-width:860px}
 
 /* Mobile bar & lightbox */
 .mbar{display:none}
@@ -407,7 +412,6 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
 
 @media (max-width:1180px){
   .nav a:nth-child(n+5){display:none}
-  .learn-grid{grid-template-columns:1fr 1fr}
   .lrow{grid-template-columns:56px minmax(0,1fr) 88px 112px}
   .lrow span:nth-child(3){display:none}
   .mag-hero{display:none}
@@ -513,7 +517,23 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
   .mbar .sq.wa{background:var(--wa);color:#fff}
   .mbar .sq.ph{background:var(--navy);color:var(--ivory)}
 }
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* Enlarged text (accessibility menu) */
+.a11y-zoom .hl,.a11y-zoom .btn,.a11y-zoom .ticket .price span{white-space:normal}
+.a11y-zoom :is(.hero-grid,.scan-grid,.compare .cards,.svc,.ye-grid,.case-grid,.about-grid,.film-grid,.faq-grid,.contact-grid){grid-template-columns:minmax(0,1fr)}
+.a11y-zoom :is(.stat-grid,.who-grid,.learn-grid,.svc-cols){grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr))}
+.a11y-zoom .stat:nth-child(n){grid-column:auto}
+.a11y-zoom .stat b{font-size:34px;flex-wrap:wrap}
+.a11y-zoom .hero{min-height:0}
+.a11y-zoom .hero h1{font-size:clamp(25px,4vw,56px)}
+.a11y-zoom h2,.a11y-zoom .contact h2,.a11y-zoom .ye-grid h2{font-size:clamp(24px,3.4vw,44px)}
+.a11y-zoom .triad{font-size:clamp(32px,4.6vw,64px)}
+.a11y-zoom .svc-tabs{position:static}
+.a11y-zoom .frame{width:min(310px,100%)}
+.a11y-zoom .finding{left:0}.a11y-zoom .statcard{right:0}
+.a11y-zoom .portrait{max-width:340px;margin-inline:auto}
+.a11y-zoom .case-video{min-height:0;aspect-ratio:9/14;max-width:380px;width:100%;margin-inline:auto}
+.a11y-zoom .channels a{overflow-wrap:anywhere;min-width:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
@@ -538,6 +558,7 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
   <symbol id="i-calc" viewBox="0 0 24 24"><rect x="5" y="2.5" width="14" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 6.5h8M8.5 11h.01M12 11h.01M15.5 11h.01M8.5 14.5h.01M12 14.5h.01M15.5 14.5h.01M8.5 18h.01M12 18h.01M15.5 18h.01" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
 </svg>
 
+<a class="skip" href="#top">דילוג לתוכן</a>
 <header class="hdr" id="hdr">
   <div class="promo">
     <span class="pulse" aria-hidden="true"></span>
@@ -564,7 +585,7 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
   </div>
 </header>
 
-<main id="top">
+<main id="top" tabindex="-1" style="outline:none">
 
 <section class="hero">
   <div class="fx bg-fx"></div>
@@ -588,7 +609,7 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
     <div class="hero-visual">
       <div class="frame">
         <div class="frame-in">
-          <video class="inview" src="assets/video/esther-loop.mp4" poster="assets/video/esther-loop.webp" muted loop playsinline preload="auto" autoplay></video>
+          <video class="inview" src="assets/video/esther-loop.mp4" poster="assets/video/esther-loop.webp" muted loop playsinline preload="auto" aria-hidden="true"></video>
           <div class="nameplate"><b>אסתר שפורקר</b><small>מייסדת המרכז לניהול ובקרה חשבונאית</small></div>
         </div>
         <div class="card-float finding">
@@ -632,19 +653,21 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
       <div class="ledger-wrap">
         <div class="ledger" id="ledger">
           <div class="ledger-title"><b>כרטסת ספקים · רבעון 3</b><small>דוגמה להמחשה</small></div>
-          <div class="lrow head"><span>תאריך</span><span>פרטים</span><span>אסמכתא</span><span>סכום ₪</span><span>בקרה</span></div>
-          <div class="lrow"><span>02.07</span><span>שכירות משרד</span><span>1102</span><span>9,800.00</span><span></span></div>
-          <div class="lrow"><span>04.07</span><span>דפוס והדפסות בע״מ</span><span>4471</span><span>3,540.00</span><span></span></div>
-          <div class="lrow" data-flag="0"><span>04.07</span><span>דפוס והדפסות בע״מ</span><span>4471</span><span>3,540.00</span><em class="flag">כפילות</em></div>
-          <div class="lrow"><span>09.07</span><span>חברת חשמל</span><span>8820</span><span>1,214.60</span><span></span></div>
-          <div class="lrow"><span>15.07</span><span>א.ב שיווק ופרסום בע״מ</span><span>2093</span><span>6,200.00</span><span></span></div>
-          <div class="lrow" data-flag="1"><span>18.07</span><span>א. ב. שיווק ופרסום</span><span>2107</span><span>6,200.00</span><em class="flag">ספק כפול</em></div>
-          <div class="lrow"><span>22.07</span><span>ציוד משרדי</span><span>3315</span><span>842.30</span><span></span></div>
-          <div class="lrow" data-flag="2"><span>03.08</span><span>מחשבים ותוכנה</span><span>5560</span><span>12,980.00</span><em class="flag">מע״מ לא נדרש</em></div>
-          <div class="lrow"><span>11.08</span><span>שירותי ניקיון</span><span>7741</span><span>1,600.00</span><span></span></div>
-          <div class="lrow" data-flag="3"><span>19.08</span><span>רכב חברה, אחזקה</span><span>6012</span><span>4,350.00</span><em class="flag">סיווג שגוי</em></div>
-          <div class="lrow"><span>02.09</span><span>ייעוץ משפטי</span><span>9104</span><span>5,000.00</span><span></span></div>
-          <div class="lrow" data-flag="4"><span>14.09</span><span>חומרי גלם · ללא חשבונית</span><span>—</span><span>18,400.00</span><em class="flag">אין חשבונית</em></div>
+          <div role="table" aria-label="כרטסת ספקים לדוגמה, רבעון 3">
+          <div class="lrow head" role="row"><span role="columnheader">תאריך</span><span role="columnheader">פרטים</span><span role="columnheader">אסמכתא</span><span role="columnheader">סכום ₪</span><span role="columnheader">בקרה</span></div>
+          <div class="lrow" role="row"><span role="cell">02.07</span><span role="cell">שכירות משרד</span><span role="cell">1102</span><span role="cell">9,800.00</span><span role="cell"></span></div>
+          <div class="lrow" role="row"><span role="cell">04.07</span><span role="cell">דפוס והדפסות בע״מ</span><span role="cell">4471</span><span role="cell">3,540.00</span><span role="cell"></span></div>
+          <div class="lrow" data-flag="0" role="row"><span role="cell">04.07</span><span role="cell">דפוס והדפסות בע״מ</span><span role="cell">4471</span><span role="cell">3,540.00</span><em class="flag" role="cell">כפילות</em></div>
+          <div class="lrow" role="row"><span role="cell">09.07</span><span role="cell">חברת חשמל</span><span role="cell">8820</span><span role="cell">1,214.60</span><span role="cell"></span></div>
+          <div class="lrow" role="row"><span role="cell">15.07</span><span role="cell">א.ב שיווק ופרסום בע״מ</span><span role="cell">2093</span><span role="cell">6,200.00</span><span role="cell"></span></div>
+          <div class="lrow" data-flag="1" role="row"><span role="cell">18.07</span><span role="cell">א. ב. שיווק ופרסום</span><span role="cell">2107</span><span role="cell">6,200.00</span><em class="flag" role="cell">ספק כפול</em></div>
+          <div class="lrow" role="row"><span role="cell">22.07</span><span role="cell">ציוד משרדי</span><span role="cell">3315</span><span role="cell">842.30</span><span role="cell"></span></div>
+          <div class="lrow" data-flag="2" role="row"><span role="cell">03.08</span><span role="cell">מחשבים ותוכנה</span><span role="cell">5560</span><span role="cell">12,980.00</span><em class="flag" role="cell">מע״מ לא נדרש</em></div>
+          <div class="lrow" role="row"><span role="cell">11.08</span><span role="cell">שירותי ניקיון</span><span role="cell">7741</span><span role="cell">1,600.00</span><span role="cell"></span></div>
+          <div class="lrow" data-flag="3" role="row"><span role="cell">19.08</span><span role="cell">רכב חברה, אחזקה</span><span role="cell">6012</span><span role="cell">4,350.00</span><em class="flag" role="cell">סיווג שגוי</em></div>
+          <div class="lrow" role="row"><span role="cell">02.09</span><span role="cell">ייעוץ משפטי</span><span role="cell">9104</span><span role="cell">5,000.00</span><span role="cell"></span></div>
+          <div class="lrow" data-flag="4" role="row"><span role="cell">14.09</span><span role="cell">חומרי גלם · ללא חשבונית</span><span role="cell">—</span><span role="cell">18,400.00</span><em class="flag" role="cell">אין חשבונית</em></div>
+          </div>
           <div class="ledger-note">הנתונים בכרטסת להמחשה בלבד, ואינם של לקוח אמיתי.</div>
         </div>
         <div class="lens" aria-hidden="true"><div class="lens-view"><div class="lens-clone"></div></div><span class="lens-handle"></span></div>
@@ -848,7 +871,7 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
   <div class="fx bg-fx"></div>
   <div class="wrap film-grid">
     <div>
-      <p class="triad" aria-label="שליטה. שקיפות מלאה. שקט נפשי."><span>שליטה.</span><span>שקיפות מלאה.</span><span>שקט נפשי.</span></p>
+      <p class="triad"><span>שליטה.</span><span>שקיפות מלאה.</span><span>שקט נפשי.</span></p>
       <p data-reveal>לישון טוב בלילה, בלי לדאוג ממה שלא רואים. כי לפעמים מה שלא בודקים בזמן עולה הרבה יותר מכסף.</p>
     </div>
     <button class="film-frame" data-video="#v-film" aria-label="ניגון: סרט התדמית">
@@ -883,7 +906,6 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
       <a class="post" href="post/הדבר-שאף-אחד-לא-מספר-לך-על-ניהול-עסק-מצליח/" data-card><small>חדש בבלוג</small><b>הדבר שאף אחד לא מספר לך על ניהול עסק מצליח</b><span>לקריאה ←</span></a>
       <a class="post" href="post/מהו-הדוח-הכספי-למס-הכנסה-והשלכותיו/" data-card><small>מדריך</small><b>מהו הדוח הכספי למס הכנסה, והשלכותיו</b><span>לקריאה ←</span></a>
       <a class="post" href="post/המשמעות-של-הכנסה-שלא-נרשמה-בספרים--אי-רישום-הכנסה/" data-card><small>מדריך</small><b>המשמעות של הכנסה שלא נרשמה בספרים</b><span>לקריאה ←</span></a>
-      <a class="post calc" href="blank-4/" data-card><small><svg class="ico" style="width:16px;height:16px;vertical-align:-3px"><use href="#i-calc"/></svg> מחשבונים</small><b>כמה עולה חשבונית אחת שלא נרשמה? בדקו בעצמכם</b><span>למחשבונים ←</span></a>
     </div>
   </div>
 </section>
@@ -943,7 +965,7 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
     <div class="footer-in">
       <img src="assets/img/logo-light.webp" alt="E.S המרכז לניהול ובקרה חשבונאית">
       <nav aria-label="קישורים">
-        <a href="#services">השירותים</a><a href="#about">אודות</a><a href="blog/">מרכז למידה</a><a href="blank-4/">מחשבונים</a><a href="#contact">צור קשר</a><a href="general-4/">נגישות</a><a href="הגנת-הפרטיות/">הגנת הפרטיות</a>
+        <a href="#services">השירותים</a><a href="#about">אודות</a><a href="blog/">מרכז למידה</a><a href="#contact">צור קשר</a><a href="general-4/">נגישות</a><a href="הגנת-הפרטיות/">הגנת הפרטיות</a>
       </nav>
       <span>שומרים על העתיד שלך: ביטחון אישי, עסקי ומשפחתי</span>
     </div>
@@ -1006,9 +1028,10 @@ onScroll();
 document.querySelectorAll('.lead-form').forEach(f => f.addEventListener('submit', async e => {
   e.preventDefault();
   const card = f.closest('.form-card'), btn = f.querySelector('[type=submit]'), err = card.querySelector('.form-error');
-  btn.disabled = true; err.hidden = true;
+  const label = btn.innerHTML;
+  btn.disabled = true; btn.setAttribute('aria-busy', 'true'); btn.textContent = 'שולחים…'; err.hidden = true;
   try {
-    const res = await fetch('https://formsubmit.co/ajax/es.service.business@gmail.com', { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(f) });
+    const res = await fetch('https://formsubmit.co/ajax/es.service.business@gmail.com', { signal: AbortSignal.timeout(60000), method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(f) });
     const data = await res.json().catch(() => ({}));
     if (!res.ok || String(data.success) !== 'true') throw new Error(data.message || res.status);
     card.classList.add('sent');
@@ -1016,12 +1039,14 @@ document.querySelectorAll('.lead-form').forEach(f => f.addEventListener('submit'
   } catch (_) {
     err.hidden = false;
   } finally {
-    btn.disabled = false;
+    btn.disabled = false; btn.removeAttribute('aria-busy'); btn.innerHTML = label;
   }
 }));
 
 // Inline muted videos play only while visible and pause while the lightbox is open
 const inlineVideos = (function () {
+  // No self-playing video when motion is switched off; the play buttons still work
+  if (document.documentElement.classList.contains('a11y-still') || matchMedia('(prefers-reduced-motion: reduce)').matches) return { hold() {}, release() {} };
   const visible = new Set();
   let held = false;
   const io = new IntersectionObserver(entries => entries.forEach(({ target, isIntersecting, intersectionRatio }) => {
@@ -1069,6 +1094,7 @@ const inlineVideos = (function () {
   const done = () => root.classList.remove('anim-pending');
   if (!window.gsap || !window.ScrollTrigger) return done();
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return done();
+  if (root.classList.contains('a11y-still') || root.classList.contains('a11y-zoom')) return done();
   gsap.registerPlugin(ScrollTrigger);
   root.classList.add('gsap');
   const wideMQ = window.matchMedia('(min-width: 860.02px)');
