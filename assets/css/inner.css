@@ -149,7 +149,7 @@ a.card:hover{translate:0 -4px}
 .fit-row small{display:block;font-size:14px;font-weight:400;color:var(--muted)}
 .fit-row a{color:var(--teal-d);font-weight:700;text-decoration:underline;text-underline-offset:4px}
 .course{border-radius:26px;overflow:hidden;background:var(--paper);box-shadow:inset 0 0 0 1px var(--line);margin-top:26px;scroll-margin-top:calc(var(--hdr) + 16px)}
-#courses{scroll-margin-top:calc(var(--hdr) + 16px)}
+.sec-t[id]{scroll-margin-top:calc(var(--hdr) + 16px)}
 .course-top{background:var(--navy);color:var(--ivory);padding:clamp(24px,3.4vw,40px);display:flex;flex-direction:column;gap:12px}
 .course-top h3{font-size:clamp(27px,3.2vw,40px)}
 .course-top h3 small{display:block;font-size:.58em;font-weight:600;color:var(--gold-2);margin-top:4px}
