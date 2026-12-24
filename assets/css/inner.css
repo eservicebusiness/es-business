@@ -210,3 +210,9 @@ a.card:hover{translate:0 -4px}
 .talks > .course.talk{margin-top:0}
 .clip-p{display:block;margin-top:8px;font-size:16px;line-height:1.6}
 @media (min-width:1000px){.clips:has(> :nth-child(3n):last-of-type){grid-template-columns:repeat(3,1fr)}}
+.clip .badge{display:inline-block;margin-bottom:12px;font-size:16px;padding:5px 16px}
+.clip-t .badge + b{font-size:24px}
+.people{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.people img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px}
+@media (min-width:701px){.feature{display:grid;grid-template-columns:1.25fr 1fr;align-items:center}.feature .clip-v{height:100%;min-height:320px}.feature .clip-t{padding:28px 34px}.feature .clip-t .badge{font-size:20px;padding:7px 20px}.feature .clip-t .badge + b{font-size:34px;line-height:1.25}.feature .clip-p{font-size:18px}}
+@media (min-width:1000px){.people{grid-template-columns:repeat(6,1fr)}}
