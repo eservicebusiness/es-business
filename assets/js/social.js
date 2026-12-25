@@ -52,7 +52,9 @@
   var row = logo.parentElement, b = document.createElement('button'), p = document.createElement('div'), nav = map.cloneNode(true);
   b.type = 'button'; b.className = 'm-btn'; b.setAttribute('aria-controls', 'm-panel');
   p.id = 'm-panel'; p.className = 'm-panel'; nav.setAttribute('aria-label', 'תפריט');
-  p.appendChild(nav); row.appendChild(b); bar.parentElement.appendChild(p);
+  var old = nav.querySelector('.f-home'), home = old.cloneNode(true); old.remove(); home.className = 'm-home';
+  home.insertAdjacentHTML('afterbegin', '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7M6.5 9.5V20h11V9.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+  nav.insertBefore(home, nav.firstChild); p.appendChild(nav); row.appendChild(b); bar.parentElement.appendChild(p);
   function set(o) {
     p.hidden = !o; b.setAttribute('aria-expanded', o); b.setAttribute('aria-label', o ? 'סגירת התפריט' : 'פתיחת התפריט');
     b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + (o ? 'M6 6l12 12M18 6L6 18' : 'M4 7h16M4 12h16M4 17h16') + '" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>';
@@ -60,6 +62,6 @@
   b.addEventListener('click', function () { set(p.hidden); });
   p.addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !p.hidden) { set(false); b.focus(); } });
-  document.addEventListener('click', function (e) { if (!p.hidden && !p.contains(e.target) && !b.contains(e.target)) set(false); });
+  document.addEventListener('click', function (e) { var path = e.composedPath(); if (!p.hidden && path.indexOf(p) < 0 && path.indexOf(b) < 0) set(false); });
   set(false);
 })();
