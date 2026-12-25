@@ -44,3 +44,22 @@
   nav.appendChild(b); nav.appendChild(list);
   document.body.appendChild(nav);
 })();
+
+/* Phone menu: a button in the header that opens the footer's list of pages. */
+(function () {
+  var bar = document.querySelector('.hdr .bar'), map = document.querySelector('.footer .f-nav'), logo = bar && bar.querySelector('.logo');
+  if (!bar || !map || !logo) return;
+  var row = logo.parentElement, b = document.createElement('button'), p = document.createElement('div'), nav = map.cloneNode(true);
+  b.type = 'button'; b.className = 'm-btn'; b.setAttribute('aria-controls', 'm-panel');
+  p.id = 'm-panel'; p.className = 'm-panel'; nav.setAttribute('aria-label', 'תפריט');
+  p.appendChild(nav); row.appendChild(b); bar.parentElement.appendChild(p);
+  function set(o) {
+    p.hidden = !o; b.setAttribute('aria-expanded', o); b.setAttribute('aria-label', o ? 'סגירת התפריט' : 'פתיחת התפריט');
+    b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + (o ? 'M6 6l12 12M18 6L6 18' : 'M4 7h16M4 12h16M4 17h16') + '" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>';
+  }
+  b.addEventListener('click', function () { set(p.hidden); });
+  p.addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !p.hidden) { set(false); b.focus(); } });
+  document.addEventListener('click', function (e) { if (!p.hidden && !p.contains(e.target) && !b.contains(e.target)) set(false); });
+  set(false);
+})();
