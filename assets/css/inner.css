@@ -229,3 +229,6 @@ a.card:hover{translate:0 -4px}
 .rev-cta h2{font-size:clamp(20px,3vw,32px)}
 .rev-cta p{margin:10px 0 20px;font-size:18px}
 .about-creds{margin:14px 0 30px;padding:0}
+.rev-intro p.future{margin:26px 0;text-align:center;font-weight:700;font-size:clamp(32px,6vw,58px);line-height:1.2;color:var(--navy)}
+.rev-intro .future span{display:inline-block;padding:0 .18em;background:linear-gradient(100deg,#F6E3B0,#D9B676) 0 88%/100% 38% no-repeat}
+.pay-end{margin-top:22px;font-weight:700;font-size:22px;color:var(--navy)}
