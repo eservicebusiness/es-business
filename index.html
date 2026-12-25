@@ -182,7 +182,7 @@ h2{font-size:clamp(34px,4.6vw,62px)}
 .ledger-title{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--navy);padding-bottom:10px;margin-bottom:4px}
 .ledger-title b{font-family:'IBM Plex Sans Hebrew','Heebo',sans-serif;font-size:20px}
 .ledger-title small{color:var(--muted);font-size:13px}
-.lrow{position:relative;display:grid;grid-template-columns:62px minmax(0,1fr) 64px 92px 120px;gap:10px;align-items:center;height:clamp(24px,3.45vh,33px);padding:0 8px;border-radius:6px;transition:background .45s}
+.lrow{position:relative;display:grid;grid-template-columns:62px minmax(0,1fr) 64px 92px 120px;gap:10px;align-items:center;height:clamp(21px,2.85vh,30px);padding:0 8px;border-radius:6px;transition:background .45s}
 .lrow.head{font-weight:700;font-size:13px;color:var(--muted);height:32px}
 .lrow.head span:nth-child(4){direction:rtl}
 html:not(.gsap) .flag-list li{background:var(--gold);color:var(--navy-0);font-weight:700}
@@ -192,7 +192,7 @@ html:not(.js) .svc-panel + .svc-panel{margin-top:18px}
 .lrow span:nth-child(4){text-align:left;direction:ltr;font-variant-numeric:tabular-nums;font-weight:500}
 .lrow span:nth-child(3){color:var(--muted);font-variant-numeric:tabular-nums}
 .lrow span:nth-child(2){white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.lrow .flag{justify-self:start;white-space:nowrap;font-style:normal;font-size:12.5px;font-weight:700;padding:3px 10px;border-radius:7px;background:var(--gold);color:var(--navy-0);opacity:0;scale:.6;transition:opacity .35s,scale .45s cubic-bezier(.3,1.7,.5,1)}
+.lrow .flag{justify-self:start;white-space:nowrap;font-style:normal;font-size:12px;line-height:1.35;font-weight:700;padding:1px 10px;border-radius:6px;background:var(--gold);color:var(--navy-0);opacity:0;scale:.6;transition:opacity .35s,scale .45s cubic-bezier(.3,1.7,.5,1)}
 .lrow.grp{background:rgba(20,35,59,.07);font-weight:700;margin-top:3px}
 .lrow.grp span:nth-child(1){display:block;grid-column:1 / -2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .lrow.grp span:only-child{grid-column:1 / -1}
@@ -204,6 +204,7 @@ html:not(.js) .svc-panel + .svc-panel{margin-top:18px}
 html:not(.gsap) .lrow[data-flag]{background:rgba(201,163,106,.22)}
 html:not(.gsap) .lrow[data-flag] .flag{opacity:1;scale:1}
 .ledger-note{margin-top:10px;font-size:12px;color:var(--muted)}
+@media (min-width:861px) and (max-height:800px){.ledger{padding:12px 22px 10px}.ledger-title{padding-bottom:5px}.ledger-note{margin-top:5px}.lrow.head{height:25px}.lrow{height:20px}}
 .lens{position:absolute;z-index:4;width:var(--L,190px);height:var(--L,190px);border-radius:50%;pointer-events:none;display:none}
 .gsap .lens{display:block}
 .lens-view{position:absolute;inset:0;border-radius:50%;overflow:hidden;background:var(--paper);box-shadow:0 0 0 7px var(--teal),0 0 0 9px rgba(255,255,255,.25),0 30px 50px -10px rgba(0,0,0,.6),inset 0 0 30px rgba(20,35,59,.18)}
@@ -521,10 +522,10 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
   .found-count{margin:16px auto 0;padding:10px 16px}
   .found-count b{font-size:34px}
   .ledger{padding:16px 14px 12px;font-size:13.5px}
-  .lrow{grid-template-columns:minmax(0,1fr) 74px 86px;height:clamp(21px,2.95svh,28px);padding:0 6px;gap:6px}
+  .lrow{grid-template-columns:minmax(0,1fr) 74px 86px;height:clamp(18px,2.45svh,25px);padding:0 6px;gap:6px}
   .lrow:not(.grp) span:nth-child(1),.lrow span:nth-child(3){display:none}
   .lrow.head{height:28px}
-  .lrow .flag{font-size:10.5px;padding:2px 6px}
+  .lrow .flag{font-size:10.5px;padding:1px 6px}
   .lens{--L:120px}
   .lens-handle{height:62px;width:11px}
   .compare .cards{grid-template-columns:1fr;gap:14px}
@@ -709,15 +710,15 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
         <span class="kicker">איך בודקים</span>
         <h2 data-split>רואים את מה שאחרים <span class="hl">מפספסים.</span></h2>
         <p>כל תנועה לבד נראית תקינה. רק ההתאמה בין הכרטסות, הבנקים והספקים חושפת את הכסף שדולף בשקט.</p>
-        <div class="found-count"><b data-found>8</b><span>ממצאים בכרטסות<br>שנבדקו עכשיו מול העיניים שלכם</span></div>
+        <div class="found-count"><b data-found>11</b><span>ממצאים בכרטסות<br>שנבדקו עכשיו מול העיניים שלכם</span></div>
         <ul class="flag-list" aria-hidden="true">
-          <li data-fl="0">חשבונית כפולה</li><li data-fl="1">חסר מספר הקצאה</li><li data-fl="2">ספק כפול</li><li data-fl="3">מע״מ תשומות שלא נדרש</li><li data-fl="4">תשלום שגוי</li><li data-fl="5">סיווג שגוי</li><li data-fl="6">צ׳ק ללא אישור</li><li data-fl="7">אין חשבונית</li>
+          <li data-fl="0">חשבונית כפולה</li><li data-fl="1">חסר מספר הקצאה</li><li data-fl="2">ספק כפול</li><li data-fl="3">מע״מ תשומות שלא נדרש</li><li data-fl="4">תשלום שגוי</li><li data-fl="5">סיווג שגוי</li><li data-fl="6">צ׳ק ללא אישור</li><li data-fl="7">אין חשבונית</li><li data-fl="8">משיכה ללא אישור</li><li data-fl="9">סכום לא ברור</li><li data-fl="10">חשד למעילה</li>
         </ul>
       </div>
       <div class="ledger-wrap">
         <div class="ledger" id="ledger">
-          <div class="ledger-title"><b>דוגמה לכרטסות ספקים והוצאות</b><small>רבעון 3 · 2026</small></div>
-          <div role="table" aria-label="דוגמה לכרטסות ספקים והוצאות, רבעון 3">
+          <div class="ledger-title"><b>דוגמה לכרטסות ספקים, הוצאות ובנק</b><small>רבעון 3 · 2026</small></div>
+          <div role="table" aria-label="דוגמה לכרטסות ספקים, הוצאות ובנק, רבעון 3">
           <div class="lrow head" role="row"><span role="columnheader">תאריך</span><span role="columnheader">פרטים</span><span role="columnheader">אסמכתא</span><span role="columnheader">סכום ₪</span><span role="columnheader">בקרה</span></div>
           <div class="lrow grp" role="row"><span role="cell" aria-colspan="5"><i>כרטסת ספק</i> דפוס והדפסות בע״מ</span></div>
           <div class="lrow" role="row"><span role="cell">04.07</span><span role="cell">חשבונית מס</span><span role="cell">4471</span><span role="cell">3,540.00</span><span role="cell"></span></div>
@@ -734,6 +735,10 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
           <div class="lrow grp" role="row"><span role="cell" aria-colspan="5"><i>כרטסת ספק</i> חומרי גלם</span></div>
           <div class="lrow" data-flag="6" role="row"><span role="cell">07.09</span><span role="cell">צ׳ק לספק</span><span role="cell">1048</span><span role="cell">8,900.00</span><em class="flag" role="cell">יצא ללא אישור</em></div>
           <div class="lrow" data-flag="7" role="row"><span role="cell">14.09</span><span role="cell">העברה בנקאית לספק</span><span role="cell">—</span><span role="cell">18,400.00</span><em class="flag" role="cell">אין חשבונית</em></div>
+          <div class="lrow grp" role="row"><span role="cell" aria-colspan="5"><i>כרטסת בנק</i> חשבון העסק</span></div>
+          <div class="lrow" data-flag="8" role="row"><span role="cell">08.09</span><span role="cell">משיכת מזומן</span><span role="cell">—</span><span role="cell">12,000.00</span><em class="flag" role="cell">ללא אישור</em></div>
+          <div class="lrow" data-flag="9" role="row"><span role="cell">16.09</span><span role="cell">שונות, בלי פירוט</span><span role="cell">—</span><span role="cell">6,780.00</span><em class="flag" role="cell">סכום לא ברור</em></div>
+          <div class="lrow" data-flag="10" role="row"><span role="cell">24.09</span><span role="cell">העברה לחשבון של עובד</span><span role="cell">—</span><span role="cell">9,450.00</span><em class="flag" role="cell">חשד למעילה</em></div>
           </div>
           <div class="ledger-note">להמחשה בלבד, לא נתוני לקוח. חשבונית מס מעל 5,000 ₪ לפני מע״מ צריכה מספר הקצאה, אחרת לא ניתן לקזז את המע״מ שלה.</div>
         </div>
@@ -969,7 +974,7 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
   <div class="mag" aria-hidden="true" data-reveal><div class="mag-view"></div><img src="assets/img/magnifier.webp" alt="" draggable="false"><i class="mag-grip"></i></div>
   <div class="wrap about-grid">
     <div class="portrait" data-reveal>
-      <div class="ph"><img src="assets/img/esther-portrait.webp" alt="אסתר שפורקר"></div>
+      <div class="ph"><img src="assets/img/esther-portrait-2.webp" alt="אסתר שפורקר"></div>
       <div class="stories">
       <button class="story-btn" data-video="#v-girl">
         <span class="thumb"><img src="assets/video/girl-story.webp" alt=""><svg class="ico"><use href="#i-play"/></svg></span>
