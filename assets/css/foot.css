@@ -16,7 +16,7 @@
 .social .s-wa svg{background:#25D366;color:#0A1424}
 .social .s-tel svg{background:linear-gradient(140deg,#F6E3B0,#D9B676 55%,#C09553);color:#0A1424}
 .slogan{margin-top:26px;text-align:center;font-size:21px;line-height:1.5;font-weight:600;color:#3CCAAE}
-.disclaimer{margin:18px auto 0;text-align:center;font-size:13px;line-height:1.8;color:rgba(246,241,231,.7);max-width:860px}
+.disclaimer{margin:46px auto 0;text-align:center;font-size:13px;line-height:1.8;color:rgba(246,241,231,.7);max-width:860px}
 @media (max-width:760px){
   .f-nav{grid-template-columns:1fr 1fr;gap:26px 20px}
   .social{gap:4px}
