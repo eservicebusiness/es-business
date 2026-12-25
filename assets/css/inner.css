@@ -249,3 +249,4 @@ a.card:hover{translate:0 -4px}
 @media (max-width:900px){.course.pic,.invite{grid-template-columns:1fr}.course.pic > img{aspect-ratio:16/11;height:auto}}
 @media (max-width:600px){.office{grid-template-columns:1fr}}
 .course.pic#independence > img{object-position:12% 50%}
+.syl small{display:block;margin-top:4px;font-size:15px;font-weight:500;color:var(--teal-d)}
