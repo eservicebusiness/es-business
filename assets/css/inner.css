@@ -239,3 +239,6 @@ a.card:hover{translate:0 -4px}
 .rev figcaption{grid-column:2;font-weight:700;font-size:16px;line-height:1.45;color:var(--gold-d)}
 .rev-t{max-width:880px;margin-inline:auto}
 @media (max-width:700px){.rev figure{grid-template-columns:34px 1fr;gap:8px 12px;padding:22px 0}.rev figure::before{width:34px;height:34px;font-size:26px;line-height:48px}.rev blockquote{font-size:17.5px}}
+.rev-intro p{font-family:var(--head);font-weight:600;font-size:clamp(20px,2.3vw,26px);line-height:1.5;color:var(--gold-d)}
+.rev-intro b{color:var(--navy)}
+.rev-intro p + p{margin-top:10px;font-size:clamp(17px,1.7vw,19px);color:var(--navy)}
