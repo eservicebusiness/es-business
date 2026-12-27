@@ -9,7 +9,7 @@ document.querySelectorAll('.lead-form').forEach(function (f) {
     var card = f.closest('.form-card'), again = card.querySelector('.wa-again');
     if (again) again.href = url;
     var w = window.open(url, '_blank');
-    if (w) { try { w.opener = null; } catch (_) {} }
+    if (w) { try { w.opener = null; } catch (_) {} } else location.href = url;
     card.classList.add('sent');
     card.querySelector('.form-thanks').focus();
   });

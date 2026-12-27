@@ -10,6 +10,7 @@
 <script src="assets/js/a11y.js"></script>
 <link rel="stylesheet" href="assets/css/foot.css">
 <script defer src="assets/js/social.js"></script>
+<script defer src="assets/js/form-check.js"></script>
 <script defer src="assets/js/form.js"></script>
 <script>document.documentElement.classList.add('anim-pending', 'js'); setTimeout(() => document.documentElement.classList.remove('anim-pending'), 2500);</script>
 <link rel="icon" href="assets/img/favicon.png" type="image/png">
@@ -474,7 +475,8 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
 @media (max-width:860px){
   :root{--hdr:64px;--promo:34px}
   body{font-size:16px}
-  .promo{font-size:12.5px;gap:8px;padding:0 10px}
+  .promo{font-size:13px;gap:7px;padding:0 8px;white-space:nowrap}
+  .promo a{padding:7px 4px}
   .nav{display:none}
   .logo,.logo img{height:42px}
   .bar-in{gap:10px}
@@ -505,9 +507,10 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
   .hero-cards{width:100%}
   .hero-cards .card-float{padding:12px 14px;text-align:right}
   .finding .num{font-size:clamp(18px,5.8vw,24px);white-space:nowrap}
-  .finding small{font-size:12px}
+  .finding small{font-size:13px}
+  .finding .tag{font-size:13px}
   .statcard b{font-size:30px}
-  .statcard small{font-size:12px}
+  .statcard small{font-size:13px}
   .coin-a{width:58px}
   .stat-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 10px}
   .stat{padding:4px 10px}
@@ -521,20 +524,20 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
   .scan-copy .kicker,.scan-copy > p,.scan-copy .flag-list{display:none}
   .found-count{margin:16px auto 0;padding:10px 16px}
   .found-count b{font-size:34px}
-  .ledger{padding:16px 14px 12px;font-size:13.5px}
-  .lrow{grid-template-columns:minmax(0,1fr) 74px 86px;height:clamp(18px,2.45svh,25px);padding:0 6px;gap:6px}
+  .ledger{padding:16px 10px 12px;font-size:13.5px}
+  .ledger-note{font-size:13px}
+  .lrow{grid-template-columns:minmax(0,1fr) 66px 92px;height:clamp(19px,2.5svh,25px);padding:0 5px;gap:4px}
   .lrow:not(.grp) span:nth-child(1),.lrow span:nth-child(3){display:none}
   .lrow.head{height:28px}
-  .lrow .flag{font-size:10.5px;padding:1px 6px}
+  .lrow .flag{font-size:11.5px;padding:1px 5px}
   .lens{--L:120px}
   .lens-handle{height:62px;width:11px}
   .compare .cards{grid-template-columns:1fr;gap:14px}
   .plus{justify-self:center;width:52px;height:52px;font-size:30px}
   .cmp-card{padding:26px 22px}
   .svc{grid-template-columns:1fr;gap:16px}
-  .svc-tabs{position:static;display:flex;overflow-x:auto;gap:8px;margin:0 -20px;padding:0 20px 4px;scrollbar-width:none}
-  .svc-tabs::-webkit-scrollbar{display:none}
-  .svc-tab{flex:none;padding:10px 14px;font-size:15px;box-shadow:inset 0 0 0 1px rgba(246,241,231,.15)}
+  .svc-tabs{position:static;grid-template-columns:1fr 1fr;gap:8px}
+  .svc-tab{gap:8px;min-height:48px;padding:10px 12px;font-size:15px;line-height:1.25;box-shadow:inset 0 0 0 1px rgba(246,241,231,.15)}
   .svc-tab[aria-selected="true"]{box-shadow:inset 0 0 0 1.5px var(--gold)}
   .svc-tab i{width:auto}
   .svc-panel{min-height:0;padding:26px 20px}
@@ -578,7 +581,7 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
   .mbar .sq.wa{background:var(--wa);color:#fff}
   .mbar .sq.ph{background:var(--navy);color:var(--ivory)}
 }
-@media (max-width:360px){.hl{white-space:normal}}
+@media (max-width:360px){.hl{white-space:normal}.promo{font-size:11.5px;gap:4px;padding:0 3px}.promo .pulse{display:none}.hero .promise{white-space:normal}.ledger{font-size:12.5px;padding-inline:6px}.lrow{grid-template-columns:minmax(0,1fr) 60px 84px;gap:3px}.lrow .flag{font-size:10.5px}}
 /* Enlarged text (accessibility menu) */
 .a11y-zoom .hl,.a11y-zoom .btn,.a11y-zoom .ticket .price span{white-space:normal}
 .a11y-zoom :is(.hero-grid,.scan-grid,.compare .cards,.svc,.ye-grid,.case-grid,.about-grid,.film-grid,.faq-grid,.contact-grid,.calcs,.calc-fields,.calc-split){grid-template-columns:minmax(0,1fr)}
@@ -981,12 +984,12 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
         <span><b>״הייתי בת שמונה.״</b><small>הסיפור שמאחורי הדיוק · 45 שניות</small></span>
       </button>
       <button class="story-btn" data-video="#v-dad">
-        <span class="thumb"><img src="assets/video/dad-age12.webp" alt=""><svg class="ico"><use href="#i-play"/></svg></span>
-        <span><b>״בגיל 12, עם אבא״</b><small>להתמקח עם סוחרים ממולחים בשדרות הר ציון בתל אביב · 34 שניות</small></span>
+        <span class="thumb"><img src="assets/video/dad-12.webp" alt=""><svg class="ico"><use href="#i-play"/></svg></span>
+        <span><b>״בגיל 12, עם אבא״</b><small>להתמקח עם סוחרים ממולחים בשדרות הר ציון בתל אביב · 36 שניות</small></span>
       </button>
       </div>
       <video id="v-girl" src="assets/video/girl-story.mp4" poster="assets/video/girl-story.webp" preload="none" playsinline hidden></video>
-      <video id="v-dad" src="assets/video/dad-age12.mp4" poster="assets/video/dad-age12.webp" preload="none" playsinline hidden></video>
+      <video id="v-dad" src="assets/video/dad-12.mp4" poster="assets/video/dad-12.webp" preload="none" playsinline hidden></video>
     </div>
     <div class="about-copy">
       <span class="kicker">אודות</span>
@@ -1011,7 +1014,7 @@ html.anim-pending [data-reveal],html.anim-pending [data-card],html.anim-pending 
       <p data-reveal>לישון טוב בלילה, בלי לדאוג ממה שלא רואים. כי לפעמים מה שלא בודקים בזמן עולה הרבה יותר מכסף.</p>
     </div>
     <button class="film-frame" data-video="#v-film" aria-label="ניגון: סרט התדמית">
-      <video id="v-film" class="inview" src="assets/video/brand-film.mp4" poster="assets/video/brand-film.webp" muted loop playsinline preload="none"></video>
+      <video id="v-film" class="inview" src="assets/video/brand-film.mp4" poster="assets/video/brand-film-2.webp" muted loop playsinline preload="none"></video>
       <span class="play"><svg class="ico"><use href="#i-play"/></svg></span>
     </button>
   </div>

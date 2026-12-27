@@ -134,7 +134,7 @@ a.card:hover{translate:0 -4px}
 .fit-row{display:grid;grid-template-columns:.8fr 1.2fr 1.1fr;gap:10px 26px;align-items:center;padding:20px 0}
 .fit-row + .fit-row{border-top:1px solid var(--line)}
 .fit-row h3{font-size:22px}
-.fit-row p{font-size:17px;font-weight:500;line-height:1.45}
+.fit-row p{text-wrap:balance;font-size:17px;font-weight:500;line-height:1.45}
 .fit-row small{display:block;font-size:14px;font-weight:400;color:var(--muted)}
 .fit-row a{color:var(--teal-d);font-weight:700;text-decoration:underline;text-underline-offset:4px}
 .course{border-radius:26px;overflow:hidden;background:var(--paper);box-shadow:inset 0 0 0 1px var(--line);margin-top:26px;scroll-margin-top:calc(var(--hdr) + 16px)}
