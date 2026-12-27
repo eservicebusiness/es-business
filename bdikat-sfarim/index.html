@@ -535,6 +535,7 @@ main section{padding:52px 0!important}
           <select aria-label="מחזור חודשי" style="padding:12px;border-radius:8px;border:1px solid var(--line);background:#000;color:var(--ink);"><option>מחזור חודשי</option><option>עד 30K</option><option>30K-100K</option><option>100K+</option></select>
           <button class="btn btn-brass" style="width:100%;" type="submit">בדקו התאמה</button>
         </form>
+        <p id="leadDone" role="status" tabindex="-1" style="margin-top:12px;font-size:18px;outline:none"></p>
         <p style="font-size:14px;color:var(--muted);margin-top:12px;">דיסקרטיות מלאה. לא מעבירים לצד שלישי.</p>
       </div>
 
@@ -825,6 +826,7 @@ main section{padding:52px 0!important}
 </script>
 
 
+<script src="../assets/js/form.js"></script>
 <script src="../assets/js/form-check.js"></script>
 <script>
 (function(){
@@ -838,10 +840,16 @@ main section{padding:52px 0!important}
       'טלפון: '+ins[1].value.trim()+'\n'+
       'סוג עסק: '+v(sel[0])+'\n'+
       'מחזור חודשי: '+v(sel[1]);
-    var url='https://wa.me/972522457117?text='+encodeURIComponent(msg);
-    var w=window.open(url,'_blank');
-    if(w){ try{ w.opener=null }catch(err){} }
-    else { try{ window.top.location.href=url }catch(err){ location.href=url } }
+    var btn=f.querySelector('button[type=submit]'), label=btn.textContent;
+    if(btn.disabled) return;
+    btn.disabled=true; btn.textContent='שולחים…';
+    window.esForm.send({name:ins[0].value,phone:ins[1].value,business:v(sel[0]),turnover:v(sel[1]),topic:'בדיקת התאמה, בדיקת ספרים'}).then(function(ok){
+      btn.disabled=false; btn.textContent=label;
+      var out=document.getElementById('leadDone');
+      if(ok){ f.style.display='none'; out.textContent='תודה, הפרטים הגיעו לאסתר. היא תחזור אליכם בהקדם.'; }
+      else { var url=window.esForm.whatsapp([msg]); out.innerHTML='השליחה לא הצליחה, אבל הפרטים לא אבדו. <a target="_blank" rel="noopener" style="text-decoration:underline">לחצו כאן לשליחה בוואטסאפ</a>'; out.querySelector('a').href=url; window.esForm.open(url); }
+      out.focus();
+    });
   });
 })();
 </script>
